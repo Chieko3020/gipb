@@ -32,7 +32,7 @@ try{
   for(const route of ['/','/news/']){
    await page.goto(server.url+route);const card=page.locator('[data-news]');
    const quoteRows=news.sections.flatMap(s=>s.rows).filter(r=>r.kind!=='note');
-   const cells=card.locator('tbody tr td:last-child');assert.equal(await cells.count(),quoteRows.length);
+   const cells=card.locator('.price-table tbody tr td:last-child');assert.equal(await cells.count(),quoteRows.length);
    for(const [index,row] of quoteRows.entries()){
     const current=Number(row.quote.match(/^[\d.]+/)[0])*0.9;
     const cell=cells.nth(index);
@@ -40,6 +40,11 @@ try{
     else {assert.ok((await cell.innerText()).includes(row.quote));assert.equal(await cell.locator('.discount-label').innerText(),`九折 ¥${current}`)}
    }
    assert.ok((await card.innerText()).includes('具体任务待更新'));
+   const summary=card.locator('.news-summary');
+   assert.equal(await summary.locator('tbody tr').count(),3);
+   assert.deepEqual(await summary.locator('tbody tr td:last-child').allInnerTexts(),['¥54','¥144','¥198']);
+   if(route==='/news/')assert.deepEqual(await summary.locator('tbody tr td:first-of-type').allInnerTexts(),['¥60','¥160','¥220']);
+   else assert.equal(await summary.locator('tbody tr td').count(),3);
    if(route==='/'){
     assert.equal(await page.locator('.offer-card a').count(),1);assert.equal(await page.locator('.offer-card a').getAttribute('href'),'/pricing/explore/snezhnaya/');
     assert.equal(await page.locator('.notes-grid').count(),0);assert.equal(await page.locator('#contact').count(),1);

@@ -51,6 +51,20 @@ try{
    check(`${device} ${route} one complete news card`,await card.count()===1);
    for(const row of news.sections.flatMap(s=>s.rows))check(`${device} ${route} news ${row.label}`,(await card.innerText()).includes(row.label));
    check(`${device} ${route} news quote row count`,await card.locator('.price-table tbody tr').count()===13);
+   const summary=card.locator('.news-summary');
+   check(`${device} ${route} summary table present`,await summary.count()===1);
+   check(`${device} ${route} summary three rows`,await summary.locator('tbody tr').count()===3);
+   const summaryLabels=await summary.locator('tbody th').allInnerTexts();
+   check(`${device} ${route} summary row labels`,summaryLabels.join('|')==='主线任务|地图探索|总计');
+   const summaryCurrent=await summary.locator('tbody tr td:last-child').allInnerTexts();
+   check(`${device} ${route} summary discounted totals`,summaryCurrent.join('|')==='¥54|¥144|¥198');
+   check(`${device} ${route} summary fits without inner scroll`,await summary.locator('.overview-table').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   if(route==='/news/'){
+    const summaryOriginal=await summary.locator('tbody tr td:first-of-type').allInnerTexts();
+    check(`${device} ${route} summary original totals`,summaryOriginal.join('|')==='¥60|¥160|¥220');
+   } else {
+    check(`${device} ${route} summary current only`,await summary.locator('tbody tr td').count()===3);
+   }
    check(`${device} ${route} layout`,await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    if(route==='/')check(`${device} news before services`,await page.evaluate(()=>Boolean(document.querySelector('[data-news]').compareDocumentPosition(document.querySelector('[aria-labelledby="services-title"]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
    await page.screenshot({path:new URL(`${device}-${route==='/'?'home':'news'}.png`,evidence).pathname,fullPage:true});

@@ -1,0 +1,39 @@
+---
+import news from '../data/news.json';
+import { money, promotionalMilli, quoteMilli } from '../data/model';
+interface Props { currentOnly?: boolean }
+const { currentOnly = false } = Astro.props;
+const sectionMilli = (title: string) => {
+  const section = news.sections.find(item => item.title === title);
+  if (!section) throw new Error(`Missing news section: ${title}`);
+  return section.rows
+    .filter(row => row.kind === 'quote' && row.depth === 1)
+    .reduce((total, row) => total + quoteMilli(row.quote), 0);
+};
+const mainMilli = sectionMilli('主线任务');
+const mapMilli = sectionMilli('地图探索');
+const totalMilli = mainMilli + mapMilli;
+const rows = [
+  { label: '主线任务', original: mainMilli },
+  { label: '地图探索', original: mapMilli },
+  { label: '总计', original: totalMilli },
+];
+---
+<section class="news-summary" aria-labelledby="news-summary-title">
+  <h3 id="news-summary-title">本次更新合计</h3>
+  <p class="table-scroll-hint">左右滑动查看完整表格</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="最近更新合计">
+    <table class="overview-table">
+      <thead><tr><th scope="col">服务项目</th>{!currentOnly && <th scope="col">原价</th>}<th scope="col">{currentOnly ? '九折价格' : '当前费用'}</th></tr></thead>
+      <tbody>{rows.map(row => <tr class:list={[{ total: row.label === '总计' }]}><th scope="row">{row.label}</th>{!currentOnly && <td>¥{money(row.original)}</td>}<td><strong>¥{money(promotionalMilli(row.original))}</strong></td></tr>)}</tbody>
+    </table>
+  </div>
+  <p class="table-footnote">合计只统计本次更新列出的 7.2 主线与地图项目；子任务为父幕拆分，不重复累计。</p>
+</section>
+<style>
+.news-summary{margin-top:30px}
+.news-summary h3{font-size:16px;font-weight:600;color:#526a4a;margin:0 0 12px}
+.news-summary .overview-table{min-width:0}
+.overview-table .total{background:#edf2e5}
+.overview-table .total th,.overview-table .total td{font-weight:600;color:#365b30}
+</style>
