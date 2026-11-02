@@ -1,0 +1,9 @@
+docs/
+node_modules/
+web/node_modules/
+web/dist/
+web/.astro/
+.env
+.env.*
+*.log
+.DS_Store
