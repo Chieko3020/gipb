@@ -1,7 +1,7 @@
 ---
 import { money,promotionalMilli,quoteMilli,type PriceRow } from '../data/model';
-interface Props {rows:PriceRow[];label:string;discount?:boolean}
-const {rows,label,discount=false}=Astro.props;
+interface Props {rows:PriceRow[];label:string;discount?:boolean;currentOnly?:boolean}
+const {rows,label,discount=false,currentOnly=false}=Astro.props;
 ---
 <p class="table-scroll-hint">左右滑动查看完整表格</p>
-<div class="table-scroll" tabindex="0" role="region" aria-label={label}><table class="price-table"><thead><tr><th scope="col">服务项目</th><th scope="col">价格</th></tr></thead><tbody>{rows.map(row=><tr class:list={[`depth-${Math.min(row.depth,3)}`,row.kind]}><td>{row.label}</td><td>{row.quote}{discount&&<span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(row.quote)))}</span>}</td></tr>)}</tbody></table></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label={label}><table class="price-table"><thead><tr><th scope="col">服务项目</th><th scope="col">价格</th></tr></thead><tbody>{rows.map(row=><tr class:list={[`depth-${Math.min(row.depth,3)}`,row.kind]}><td>{row.label}</td><td>{discount&&currentOnly ? `${money(promotionalMilli(quoteMilli(row.quote)))} 元` : row.quote}{discount&&!currentOnly&&<span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(row.quote)))}</span>}</td></tr>)}</tbody></table></div>

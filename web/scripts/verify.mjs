@@ -5,7 +5,7 @@ import { browser, staticServer } from './browser-helpers.mjs';
 const data=JSON.parse(await readFile(new URL('../src/data/catalog.json',import.meta.url),'utf8'));
 const expected={mondstadt:[60000,420000,480000],liyue:[200000,620000,820000],inazuma:[100000,630000,730000],sumeru:[250000,1160000,1410000],fontaine:[200000,800000,1000000],natlan:[270000,800000,1070000],'nod-krai':[400000,570000,970000],snezhnaya:[180000,425000,605000]};
 for(const r of data.regions) assert.deepEqual([r.mainMilli,r.mapMilli,r.totalMilli],expected[r.id],r.id);
-assert.equal(data.regions.find(r=>r.id==='snezhnaya').discountMilli,550500);
+assert.equal(data.regions.find(r=>r.id==='snezhnaya').discountMilli,544500);
 assert.deepEqual([data.tasks.story.length,data.tasks.tribe.length,data.tasks.hangout.length],[58,6,19]);
 assert.equal(data.services.length,6); assert.equal(data.regions.length,8);
 assert.ok(!JSON.stringify(data).includes('圣牌'),'Cancelled service remains in catalog');
@@ -30,9 +30,9 @@ try {
    if(['/','/pricing/','/pricing/sidequest/','/pricing/explore/','/pricing/explore/snezhnaya/','/pricing/explore/snezhnaya/map/'].includes(route))await page.screenshot({path:new URL(`${device}-${route.replaceAll('/','-')||'home'}.png`,evidence).pathname,fullPage:true});
   }
   await page.goto(server.url+'/pricing/sidequest/');assert.equal(await page.locator('.task-table tbody tr').count(),83);if(device==='mobile'){const table=page.locator('.task-section .table-scroll').first();await table.focus();await page.keyboard.press('ArrowRight');await page.waitForTimeout(100);assert.ok(await table.evaluate(el=>el.scrollLeft>0),'Mobile table must support keyboard horizontal scrolling');assert.ok(await page.locator('.table-scroll-hint').first().isVisible(),'Mobile table scroll cue');}
-  await page.goto(server.url+'/pricing/explore/snezhnaya/');assert.ok((await page.locator('body').innerText()).includes('550.5'));
+  await page.goto(server.url+'/pricing/explore/snezhnaya/');assert.ok((await page.locator('body').innerText()).includes('544.5'));
   await page.goto(server.url+'/pricing/explore/snezhnaya/story/');
-  const mainText=await page.locator('body').innerText();assert.ok(mainText.includes('168'));assert.ok(mainText.includes('坏灭肇始之时'));assert.ok(mainText.includes('寄自彼岸的昨日'));assert.equal(await page.locator('#version-7-2 .price-table tbody tr').count(),10);assert.equal(await page.locator('#version-7-1 .price-table tbody tr').count(),2);assert.equal(await page.locator('#version-7-1 .discount-label').count(),0);assert.equal(await page.locator('#version-7-2 .discount-label').count(),10);assert.ok(!mainText.includes('7.2主线待更新'));
+  const mainText=await page.locator('body').innerText();assert.ok(mainText.includes('162'));assert.ok(mainText.includes('坏灭肇始之时'));assert.ok(mainText.includes('寄自彼岸的昨日'));assert.equal(await page.locator('#version-7-2 .price-table tbody tr').count(),10);assert.equal(await page.locator('#version-7-1 .price-table tbody tr').count(),2);assert.equal(await page.locator('#version-7-1 .discount-label').count(),2);assert.equal(await page.locator('#version-7-2 .discount-label').count(),10);assert.ok(!mainText.includes('7.2主线待更新'));
   await context.close();
  }
  // Every internal target, including hash jumps, resolves against the produced build.

@@ -11,7 +11,7 @@ assert.deepEqual(news.sections[0].rows,main,'News main prices match formal catal
 assert.deepEqual(news.sections[1].rows,rows(north.versions.at(-1)).filter(row=>row.kind!=='total'),'News map prices match formal catalog');
 assert.equal(main.filter(row=>row.depth===1).reduce((sum,row)=>sum+amount(row),0),60);
 for(let i=0;i<main.length;){const parent=main[i++];let sum=0;while(i<main.length&&main[i].depth>parent.depth)sum+=amount(main[i++]);assert.equal(sum,amount(parent),'Subtasks split each parent quote');}
-assert.deepEqual([north.mainMilli,north.mapMilli,north.totalMilli,north.discountMilli],[180000,425000,605000,550500]);
+assert.deepEqual([north.mainMilli,north.mapMilli,north.totalMilli,north.discountMilli],[180000,425000,605000,544500]);
 const evidence=new URL('../../docs/codex/validation-news-map/',import.meta.url);await mkdir(evidence,{recursive:true});
 const server=await staticServer(),instance=await browser(),checks=[];
 const check=(name,condition)=>{checks.push({name,pass:Boolean(condition)});assert.ok(condition,name)};
@@ -44,7 +44,7 @@ try{
   check(`${device} 7.0 dwelling notes removed`,!(await page.locator('#version-7-0 .price-notes-card').innerText()).includes('雪原上的猎手'));
   await page.goto(server.url+'/pricing/explore/snezhnaya/story/');
   check(`${device} 7.2 ten parent/child rows`,await page.locator('#version-7-2 .price-table tbody tr').count()===10);
-  check(`${device} 7.1 no discount`,await page.locator('#version-7-1 .discount-label').count()===0);
+  check(`${device} 7.1 both rows discounted`,await page.locator('#version-7-1 .discount-label').count()===2);
   for(const route of ['/','/news/']){
    await page.goto(server.url+route);
    const card=page.locator('[data-news]');

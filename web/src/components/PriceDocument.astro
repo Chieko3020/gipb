@@ -2,8 +2,8 @@
 import type {PriceDocument} from '../data/model';
 import {sectionTree} from '../data/price-document';
 import PriceSection from './PriceSection.astro';
-interface Props {document:PriceDocument;showTitle?:boolean;discount?:boolean}
-const {document:doc,showTitle=true,discount=false}=Astro.props;
+interface Props {document:PriceDocument;showTitle?:boolean;discount?:boolean;currentOnly?:boolean}
+const {document:doc,showTitle=true,discount=false,currentOnly=false}=Astro.props;
 let sections=sectionTree(doc.sections);
 if(doc.presentation==='difficulty-list') {
  const initial=sections.filter(section=>section.title==='价目明细');
@@ -13,5 +13,5 @@ if(doc.presentation==='difficulty-list') {
 ---
 <article class="price-document">
 {showTitle&&<h2 class="document-title">{doc.title}</h2>}
-{sections.map(node=><PriceSection node={node} discount={discount} groupedChallenge={doc.presentation==='grouped-challenge'} mergeNotes={doc.presentation==='map-version'} documentTitle={doc.title}/>)}
+{sections.map(node=><PriceSection node={node} discount={discount} currentOnly={currentOnly} groupedChallenge={doc.presentation==='grouped-challenge'} mergeNotes={doc.presentation==='map-version'} documentTitle={doc.title}/>)}
 </article>

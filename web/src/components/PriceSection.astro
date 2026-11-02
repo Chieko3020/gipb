@@ -4,8 +4,8 @@ import PriceTable from './PriceTable.astro';
 import NoteList from './NoteList.astro';
 import {noteCards,noteTree,comparisonRows,type DocumentNode} from '../data/price-document';
 import {money,promotionalMilli,quoteMilli} from '../data/model';
-interface Props {node:DocumentNode;discount?:boolean;groupedChallenge?:boolean;mergeNotes?:boolean;documentTitle:string}
-const {node,discount=false,groupedChallenge=false,mergeNotes=false,documentTitle}=Astro.props;
+interface Props {node:DocumentNode;discount?:boolean;currentOnly?:boolean;groupedChallenge?:boolean;mergeNotes?:boolean;documentTitle:string}
+const {node,discount=false,currentOnly=false,groupedChallenge=false,mergeNotes=false,documentTitle}=Astro.props;
 const allNotes=node.rows.length>0&&node.rows.every(row=>row.kind==='note')&&!node.children.length;
 const compare=groupedChallenge&&node.children.length>0&&node.children.every(child=>!child.children.length);
 const rows=compare?comparisonRows(node):node.rows.filter(row=>row.kind!=='note');
@@ -18,8 +18,8 @@ const Heading=`h${Math.min(5,node.level+1)}`;
 const CardHeading=`h${Math.min(6,implicit?node.level+1:node.level+2)}`;
 ---
 {allNotes ? <aside class="price-notes-card" data-price-section={title}><Heading>{implicit?'服务说明':title}</Heading><NoteList items={noteTree(node.rows)}/></aside> : <section class:list={['price-section',{'price-group':node.children.length>0}]} data-price-section={title}>
-  {!implicit&&<div class="price-section-heading"><Heading>{title}</Heading>{single&&<p class="standalone-price">{rows[0].quote}{discount&&<span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(rows[0].quote)))}</span>}</p>}</div>}
-  {rows.length>0&&(!single||implicit)&&<PriceTable rows={rows} label={`${documentTitle} ${title}`} discount={discount}/>}
+  {!implicit&&<div class="price-section-heading"><Heading>{title}</Heading>{single&&<p class="standalone-price">{discount&&currentOnly ? `${money(promotionalMilli(quoteMilli(rows[0].quote)))} 元` : rows[0].quote}{discount&&!currentOnly&&<span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(rows[0].quote)))}</span>}</p>}</div>}
+  {rows.length>0&&(!single||implicit)&&<PriceTable rows={rows} label={`${documentTitle} ${title}`} discount={discount} currentOnly={currentOnly}/>}
   {cards.map(card=><aside class="price-notes-card"><CardHeading>服务说明</CardHeading><NoteList items={card.items}/></aside>)}
-  {!compare&&node.children.map(child=><PriceSection node={child} discount={discount} groupedChallenge={groupedChallenge} mergeNotes={mergeNotes} documentTitle={documentTitle}/>)}
+  {!compare&&node.children.map(child=><PriceSection node={child} discount={discount} currentOnly={currentOnly} groupedChallenge={groupedChallenge} mergeNotes={mergeNotes} documentTitle={documentTitle}/>)}
 </section>}

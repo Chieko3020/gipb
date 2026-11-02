@@ -2805,7 +2805,7 @@
       "mainMilli": 180000,
       "mapMilli": 425000,
       "totalMilli": 605000,
-      "discountMilli": 550500,
+      "discountMilli": 544500,
       "main": {
         "title": "主线任务",
         "sections": [
@@ -4624,7 +4624,12 @@
     "地图套餐已包含的收集项目不重复计费；单独购买其它服务前请沟通账号进度。"
   ],
   "snezhnayaPromotion": {
-    "versions": [
+    "mainVersions": [
+      "7.0",
+      "7.1",
+      "7.2"
+    ],
+    "mapVersions": [
       "7.0",
       "7.2"
     ],

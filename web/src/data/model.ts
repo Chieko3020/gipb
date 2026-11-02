@@ -10,7 +10,7 @@ export const serviceUrl = (id: string) => `/pricing/${id}/`;
 export const corePaths = ['/', '/pricing/', ...catalog.services.map(s => serviceUrl(s.id)), ...catalog.regions.flatMap(r => [regionUrl(r.id), ...['story', 'map', 'other'].map(p => regionUrl(r.id, p))])];
 
 const promotionRegion = catalog.regions.find(region => region.id === 'snezhnaya')!;
-const promotionPolicy = catalog.snezhnayaPromotion;
+export const promotionPolicy = catalog.snezhnayaPromotion;
 export const quoteMilli = (quote: string) => {
   const match = quote.match(/^(\d+)(?:\.(\d{1,3}))?\s*元/);
   if (!match) throw new Error(`Expected a monetary quote: ${quote}`);
@@ -22,13 +22,13 @@ const mainRows = allMainRows.filter(row => row.kind === 'quote' && row.depth ===
 export const promotionMainVersions = [...new Set(mainRows.map(row => row.version!))].map(version => {
   const rows = allMainRows.filter(row => row.kind === 'quote' && row.version === version);
   const originalMilli = rows.filter(row => row.depth === 1).reduce((total, row) => total + quoteMilli(row.quote), 0);
-  const discounted = promotionPolicy.versions.includes(version);
+  const discounted = promotionPolicy.mainVersions.includes(version);
   return { version, rows, originalMilli, discounted, currentMilli: discounted ? promotionalMilli(originalMilli) : originalMilli };
 });
 const mainCurrentMilli = promotionMainVersions.reduce((total, version) => total + version.currentMilli, 0);
 const mapCurrentMilli = promotionRegion.versions.reduce((total, version) => {
   const originalMilli = quoteMilli(version.sections.flatMap(section => section.rows).find(row => row.kind === 'total')!.quote);
-  return total + (promotionPolicy.versions.includes(version.version) ? promotionalMilli(originalMilli) : originalMilli);
+  return total + (promotionPolicy.mapVersions.includes(version.version) ? promotionalMilli(originalMilli) : originalMilli);
 }, 0);
 export const promotionQuote = { region: promotionRegion, mainCurrentMilli, mapCurrentMilli, totalCurrentMilli: mainCurrentMilli + mapCurrentMilli };
 export const currentRegionTotal = (region: Region) => region.id === promotionRegion.id ? promotionQuote.totalCurrentMilli : region.totalMilli;

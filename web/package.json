@@ -8,7 +8,7 @@
     "build": "node scripts/build-info.mjs && astro build && node scripts/export-prices.mjs",
     "check": "astro check",
     "preview": "astro preview --host 127.0.0.1 --port 4327",
-    "test": "node scripts/verify.mjs && node scripts/verify-price-structure.mjs && node scripts/verify-news-map.mjs",
+    "test": "node scripts/verify.mjs && node scripts/verify-price-structure.mjs && node scripts/verify-news-map.mjs && node scripts/verify-navigation-offer.mjs",
     "export:prices": "node scripts/export-prices.mjs",
     "optimize:images": "node scripts/optimize-images.mjs",
     "test:a11y": "node scripts/a11y.mjs"
