@@ -9,3 +9,4 @@ web/.astro/
 .DS_Store
 
 images/*.png
+web/public/build-info.json

@@ -7,7 +7,7 @@ const { document: doc, showTitle = true, discount = false } = Astro.props;
   {showTitle && <h2 class="document-title">{doc.title}</h2>}
   {doc.sections.map(section => <section class="price-section">
     {section.title !== '价目明细' && <h3>{section.title}</h3>}
-    <div class="table-scroll" tabindex="0" role="region" aria-label={`${doc.title} ${section.title}`}>
+    <p class="table-scroll-hint">左右滑动查看完整表格</p><div class="table-scroll" tabindex="0" role="region" aria-label={`${doc.title} ${section.title}`}>
       <table class="price-table">
         <thead><tr><th scope="col">服务 / 包含内容</th><th scope="col">价格 / 说明</th></tr></thead>
         <tbody>{section.rows.map(row => <tr class:list={[`depth-${Math.min(row.depth, 3)}`, row.kind]}><td>{row.depth > 0 && <span class="row-branch" aria-hidden="true">{row.depth > 1 ? '·' : '↳'}</span>}{row.label}</td><td>{row.quote}{discount && row.kind !== 'note' && <span class="discount-label">九折 ¥{money(Math.round(Number.parseFloat(row.quote) * 1000 * 9 / 10))}</span>}</td></tr>)}</tbody>

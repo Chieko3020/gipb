@@ -10,7 +10,7 @@ export async function browser() {
 }
 export async function staticServer() {
   const root = new URL('../dist/', import.meta.url).pathname;
-  const types = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.png':'image/png','.webp':'image/webp','.svg':'image/svg+xml','.xml':'application/xml','.txt':'text/plain'};
+  const types = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.png':'image/png','.webp':'image/webp','.svg':'image/svg+xml','.xml':'application/xml','.txt':'text/plain','.json':'application/json'};
   const server = createServer(async (req,res) => {
     try {
       const decoded = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
