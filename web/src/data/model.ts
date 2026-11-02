@@ -17,10 +17,11 @@ export const quoteMilli = (quote: string) => {
   return Number(match[1]) * 1000 + Number((match[2] || '').padEnd(3, '0'));
 };
 export const promotionalMilli = (amount: number) => Math.round(amount * promotionPolicy.numerator / promotionPolicy.denominator);
-const mainRows: PriceRow[] = promotionRegion.main.sections.flatMap(section => section.rows).filter(row => row.kind === 'quote' && row.depth === 1);
+const allMainRows: PriceRow[] = promotionRegion.main.sections.flatMap(section => section.rows);
+const mainRows = allMainRows.filter(row => row.kind === 'quote' && row.depth === 1);
 export const promotionMainVersions = [...new Set(mainRows.map(row => row.version!))].map(version => {
-  const rows = mainRows.filter(row => row.version === version);
-  const originalMilli = rows.reduce((total, row) => total + quoteMilli(row.quote), 0);
+  const rows = allMainRows.filter(row => row.kind === 'quote' && row.version === version);
+  const originalMilli = rows.filter(row => row.depth === 1).reduce((total, row) => total + quoteMilli(row.quote), 0);
   const discounted = promotionPolicy.versions.includes(version);
   return { version, rows, originalMilli, discounted, currentMilli: discounted ? promotionalMilli(originalMilli) : originalMilli };
 });

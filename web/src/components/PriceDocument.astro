@@ -13,5 +13,5 @@ if(doc.presentation==='difficulty-list') {
 ---
 <article class="price-document">
 {showTitle&&<h2 class="document-title">{doc.title}</h2>}
-{sections.map(node=><PriceSection node={node} discount={discount} groupedChallenge={doc.presentation==='grouped-challenge'} documentTitle={doc.title}/>)}
+{sections.map(node=><PriceSection node={node} discount={discount} groupedChallenge={doc.presentation==='grouped-challenge'} mergeNotes={doc.presentation==='map-version'} documentTitle={doc.title}/>)}
 </article>

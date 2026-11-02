@@ -1,0 +1,11 @@
+---
+import PriceDocument from './PriceDocument.astro';
+import news from '../data/news.json';
+interface Props { linked?: boolean }
+const {linked=true}=Astro.props;
+---
+<article class="news-card" data-news>
+<div class="section-heading"><div><span class="eyebrow">LATEST UPDATE</span><h2 id="news-title">最近更新</h2></div>{linked&&<a class="text-link" href="/news/">更新详情 <span aria-hidden="true">↗</span></a>}</div>
+<PriceDocument document={news}/>
+</article>
+<style>.news-card{padding:clamp(20px,4vw,40px);background:var(--surface,#fffef8);border:1px solid #dbe2ce;border-radius:14px}.news-card .section-heading{margin-bottom:24px}</style>

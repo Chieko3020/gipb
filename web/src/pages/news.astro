@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import News from '../components/News.astro';
+import Contacts from '../components/Contacts.astro';
+---
+<Base title="最近更新 · Struna 原神个人代肝">
+<div class="container breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><span aria-current="page">最近更新</span></div>
+<section class="page-heading container"><span class="eyebrow">LATEST UPDATE</span><h1>最近更新<span class="heading-dot">.</span></h1><p>查看新版本服务项目与正式报价。子任务价格为父幕拆分，不重复累计。</p></section>
+<div class="container content-container"><News linked={false}/><Contacts compact/></div>
+</Base>

@@ -1,0 +1,111 @@
+{
+  "title": "至冬 7.2 定价",
+  "sections": [
+    {
+      "title": "主线任务",
+      "level": 2,
+      "rows": [
+        {
+          "label": "第五幕 : 坏灭肇始之时",
+          "quote": "30 元",
+          "depth": 1,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "如同消融的积雪",
+          "quote": "15 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "迈向未来的一步",
+          "quote": "15 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "第六幕 : 寄自彼岸的昨日",
+          "quote": "30 元",
+          "depth": 1,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "僭越者的试炼",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "风和自由",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "雷和永恒",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "草和智慧",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "火和战争",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        },
+        {
+          "label": "叩响终幕之门",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote",
+          "version": "7.2"
+        }
+      ]
+    },
+    {
+      "title": "地图探索",
+      "level": 2,
+      "rows": [
+        {
+          "label": "新基捷城",
+          "quote": "50 元",
+          "depth": 1,
+          "kind": "quote"
+        },
+        {
+          "label": "如翼之峰",
+          "quote": "50 元",
+          "depth": 1,
+          "kind": "quote"
+        },
+        {
+          "label": "完成任务",
+          "quote": "60 元",
+          "depth": 1,
+          "kind": "quote"
+        },
+        {
+          "label": "具体任务待更新",
+          "quote": "说明",
+          "depth": 2,
+          "kind": "note"
+        }
+      ]
+    }
+  ]
+}

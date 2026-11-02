@@ -4,12 +4,13 @@ import PriceTable from './PriceTable.astro';
 import NoteList from './NoteList.astro';
 import {noteCards,noteTree,comparisonRows,type DocumentNode} from '../data/price-document';
 import {money,promotionalMilli,quoteMilli} from '../data/model';
-interface Props {node:DocumentNode;discount?:boolean;groupedChallenge?:boolean;documentTitle:string}
-const {node,discount=false,groupedChallenge=false,documentTitle}=Astro.props;
+interface Props {node:DocumentNode;discount?:boolean;groupedChallenge?:boolean;mergeNotes?:boolean;documentTitle:string}
+const {node,discount=false,groupedChallenge=false,mergeNotes=false,documentTitle}=Astro.props;
 const allNotes=node.rows.length>0&&node.rows.every(row=>row.kind==='note')&&!node.children.length;
 const compare=groupedChallenge&&node.children.length>0&&node.children.every(child=>!child.children.length);
 const rows=compare?comparisonRows(node):node.rows.filter(row=>row.kind!=='note');
-const cards=compare?[...noteCards(node.rows),...node.children.flatMap(child=>noteCards(child.rows))]:noteCards(node.rows);
+const separateCards=compare?[...noteCards(node.rows),...node.children.flatMap(child=>noteCards(child.rows))]:noteCards(node.rows);
+const cards=mergeNotes&&separateCards.length?[{title:'服务说明',items:separateCards.flatMap(card=>card.items)}]:separateCards;
 const title=node.title.trim()==='包含服务'?'服务范围':node.title.trim();
 const implicit=title==='价目明细';
 const single=rows.length===1&&rows[0].label.trim()===node.title.trim();
@@ -20,5 +21,5 @@ const CardHeading=`h${Math.min(6,implicit?node.level+1:node.level+2)}`;
   {!implicit&&<div class="price-section-heading"><Heading>{title}</Heading>{single&&<p class="standalone-price">{rows[0].quote}{discount&&<span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(rows[0].quote)))}</span>}</p>}</div>}
   {rows.length>0&&(!single||implicit)&&<PriceTable rows={rows} label={`${documentTitle} ${title}`} discount={discount}/>}
   {cards.map(card=><aside class="price-notes-card"><CardHeading>服务说明</CardHeading><NoteList items={card.items}/></aside>)}
-  {!compare&&node.children.map(child=><PriceSection node={child} discount={discount} groupedChallenge={groupedChallenge} documentTitle={documentTitle}/>)}
+  {!compare&&node.children.map(child=><PriceSection node={child} discount={discount} groupedChallenge={groupedChallenge} mergeNotes={mergeNotes} documentTitle={documentTitle}/>)}
 </section>}

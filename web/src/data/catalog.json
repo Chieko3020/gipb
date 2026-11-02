@@ -54,6 +54,24 @@
             "level": 2,
             "rows": [
               {
+                "label": "1.0 版本总计",
+                "quote": "120 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "1.2 版本总计",
+                "quote": "120 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "6.5 版本总计",
+                "quote": "180 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
                 "label": "总计",
                 "quote": "420 元",
                 "depth": 0,
@@ -157,7 +175,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "1.2",
@@ -193,7 +212,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "6.5",
@@ -259,7 +279,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/mondstadt.webp"
@@ -345,6 +366,24 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "1.0 版本总计",
+                "quote": "250 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "2.6 版本总计",
+                "quote": "190 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "4.4 版本总计",
+                "quote": "180 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "620 元",
@@ -443,7 +482,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "2.6",
@@ -491,7 +531,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "4.4",
@@ -551,7 +592,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/liyue.webp"
@@ -613,6 +655,30 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "2.0 版本总计",
+                "quote": "210 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "2.1 版本总计",
+                "quote": "130 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "2.2 版本总计",
+                "quote": "130 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "2.4 版本总计",
+                "quote": "160 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "630 元",
@@ -704,7 +770,7 @@
                   "kind": "quote"
                 },
                 {
-                  "label": "需要 7 个自然日完成，影响相关宝箱与神瞳探索",
+                  "label": "踏鞴物语需要 7 个自然日完成，影响相关宝箱与神瞳探索",
                   "quote": "包含",
                   "depth": 3,
                   "kind": "note"
@@ -723,7 +789,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "2.1",
@@ -771,7 +838,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "2.2",
@@ -831,7 +899,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "2.4",
@@ -897,7 +966,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/inazuma.webp"
@@ -977,6 +1047,30 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "3.0 版本总计",
+                "quote": "580 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "3.1 版本总计",
+                "quote": "250 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "3.4 版本总计",
+                "quote": "160 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "3.6 版本总计",
+                "quote": "170 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "1160 元",
@@ -1165,7 +1259,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "3.1",
@@ -1249,7 +1344,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "3.4",
@@ -1339,7 +1435,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "3.6",
@@ -1417,7 +1514,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/sumeru.webp"
@@ -1491,6 +1589,30 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "4.0 版本总计",
+                "quote": "240 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "4.1 版本总计",
+                "quote": "180 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "4.2 版本总计",
+                "quote": "200 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "4.6 版本总计",
+                "quote": "180 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "800 元",
@@ -1601,7 +1723,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "4.1",
@@ -1667,7 +1790,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "4.2",
@@ -1708,7 +1832,7 @@
                   "kind": "quote"
                 },
                 {
-                  "label": "包含前置任务「最初的事实」，为「未完成的喜剧」后续",
+                  "label": "藻海的寻踪包含前置任务「最初的事实」，为「未完成的喜剧」后续",
                   "quote": "包含",
                   "depth": 3,
                   "kind": "note"
@@ -1751,7 +1875,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "4.6",
@@ -1823,7 +1948,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/fontaine.webp"
@@ -1909,6 +2035,30 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "5.0 版本总计",
+                "quote": "250 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "5.2 版本总计",
+                "quote": "200 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "5.5 版本总计",
+                "quote": "210 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "5.8 版本总计",
+                "quote": "140 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "800 元",
@@ -2013,7 +2163,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "5.2",
@@ -2085,7 +2236,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "5.5",
@@ -2157,7 +2309,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "5.8",
@@ -2226,10 +2379,17 @@
                   "quote": "10 元",
                   "depth": 2,
                   "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图火神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/natlan.webp"
@@ -2333,6 +2493,24 @@
             "title": "价目明细",
             "level": 2,
             "rows": [
+              {
+                "label": "6.0 版本总计",
+                "quote": "210 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "6.3 版本总计",
+                "quote": "210 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "6.7 版本总计",
+                "quote": "150 元",
+                "depth": 0,
+                "kind": "quote"
+              },
               {
                 "label": "总计",
                 "quote": "570 元",
@@ -2455,7 +2633,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "6.3",
@@ -2533,7 +2712,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         },
         {
           "version": "6.7",
@@ -2611,7 +2791,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/nod-krai.webp"
@@ -2622,9 +2803,9 @@
       "tagline": "雪原深处的全新旅程",
       "element": "Cryo",
       "mainMilli": 180000,
-      "mapMilli": 265000,
-      "totalMilli": 445000,
-      "discountMilli": 406500,
+      "mapMilli": 425000,
+      "totalMilli": 605000,
+      "discountMilli": 550500,
       "main": {
         "title": "主线任务",
         "sections": [
@@ -2674,9 +2855,65 @@
                 "version": "7.2"
               },
               {
+                "label": "如同消融的积雪",
+                "quote": "15 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "迈向未来的一步",
+                "quote": "15 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
                 "label": "第六幕 : 寄自彼岸的昨日",
                 "quote": "30 元",
                 "depth": 1,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "僭越者的试炼",
+                "quote": "5 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "风和自由",
+                "quote": "5 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "雷和永恒",
+                "quote": "5 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "草和智慧",
+                "quote": "5 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "火和战争",
+                "quote": "5 元",
+                "depth": 2,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "叩响终幕之门",
+                "quote": "5 元",
+                "depth": 2,
                 "kind": "quote",
                 "version": "7.2"
               }
@@ -2685,15 +2922,27 @@
         ]
       },
       "mapSummary": {
-        "title": "地图探索 截至 7.0 版本",
+        "title": "地图探索 截至 7.2 版本",
         "sections": [
           {
             "title": "价目明细",
             "level": 2,
             "rows": [
               {
-                "label": "总计",
+                "label": "7.0 版本总计",
                 "quote": "265 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "7.2 版本总计",
+                "quote": "160 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "总计",
+                "quote": "425 元",
                 "depth": 0,
                 "kind": "total"
               },
@@ -2818,22 +3067,22 @@
                   "kind": "quote"
                 },
                 {
-                  "label": "雪原上的猎手、影域的遗留",
-                  "quote": "包含",
+                  "label": "雪原上的猎手+影域的遗留",
+                  "quote": "5 元",
                   "depth": 3,
-                  "kind": "note"
+                  "kind": "quote"
                 },
                 {
-                  "label": "如汐歌幽诉之地",
-                  "quote": "包含",
+                  "label": "如汐歌幽诉之地+潮自回声",
+                  "quote": "5 元",
                   "depth": 3,
-                  "kind": "note"
+                  "kind": "quote"
                 },
                 {
-                  "label": "潮自回声，未谢幕者",
-                  "quote": "包含",
+                  "label": "未谢幕者",
+                  "quote": "5 元",
                   "depth": 3,
-                  "kind": "note"
+                  "kind": "quote"
                 },
                 {
                   "label": "包含当前地图冰神瞳、影生翼滴与枪械蓝图",
@@ -2843,7 +3092,51 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "map-version"
+        },
+        {
+          "version": "7.2",
+          "title": "7.2 至冬地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "160 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "新基捷城",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "如翼之峰",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "具体任务待更新",
+                  "quote": "说明",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ],
+          "presentation": "map-version"
         }
       ],
       "image": "/images/snezhnaya.webp"
