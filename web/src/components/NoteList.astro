@@ -1,0 +1,7 @@
+---
+import NoteList from './NoteList.astro';
+import type { NoteNode } from '../data/price-document';
+interface Props { items: NoteNode[] }
+const {items}=Astro.props;
+---
+<ul class="price-note-list">{items.map(item=><li>{item.text}{item.children.length>0&&<NoteList items={item.children}/>}</li>)}</ul>

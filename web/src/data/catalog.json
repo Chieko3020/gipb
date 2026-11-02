@@ -66,7 +66,7 @@
                 "kind": "note"
               },
               {
-                "label": "收集全部技忆团块，并补充宝箱产出的摹忆因子使供奉满级",
+                "label": "技忆团块和摹忆因子详情：收集全部技忆团块，并补充宝箱产出的摹忆因子使供奉满级",
                 "quote": "说明",
                 "depth": 0,
                 "kind": "note"
@@ -526,12 +526,6 @@
                   "kind": "quote"
                 },
                 {
-                  "label": "包含苍灵鲤",
-                  "quote": "包含",
-                  "depth": 2,
-                  "kind": "note"
-                },
-                {
                   "label": "完成任务 沉玉祝珑及相关探索任务",
                   "quote": "40 元",
                   "depth": 1,
@@ -547,6 +541,12 @@
                   "label": "赤望所居，锦落云程解锁供奉",
                   "quote": "包含",
                   "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含苍灵鲤",
+                  "quote": "包含",
+                  "depth": 0,
                   "kind": "note"
                 }
               ]
@@ -2667,14 +2667,14 @@
                 "version": "7.1"
               },
               {
-                "label": "第七章 第五幕 : 坏灭肇始之时",
+                "label": "第五幕 : 坏灭肇始之时",
                 "quote": "30 元",
                 "depth": 1,
                 "kind": "quote",
                 "version": "7.2"
               },
               {
-                "label": "第七章 第六幕 : 寄自彼岸的昨日",
+                "label": "第六幕 : 寄自彼岸的昨日",
                 "quote": "30 元",
                 "depth": 1,
                 "kind": "quote",
@@ -2875,6 +2875,11 @@
               ]
             },
             {
+              "title": "1. 日常单价",
+              "level": 2,
+              "rows": []
+            },
+            {
               "title": "完成每日委托",
               "level": 3,
               "rows": [
@@ -2971,6 +2976,11 @@
               ]
             },
             {
+              "title": "2. 按月服务",
+              "level": 2,
+              "rows": []
+            },
+            {
               "title": "Basic 日常代理",
               "level": 3,
               "rows": [
@@ -3036,9 +3046,15 @@
               "rows": [
                 {
                   "label": "Plus 包含版本活动",
-                  "quote": "50 元 / 月，必须消耗历练点",
+                  "quote": "50 元 / 月",
                   "depth": 0,
                   "kind": "quote"
+                },
+                {
+                  "label": "必须消耗历练点",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
                 }
               ]
             },
@@ -3108,9 +3124,15 @@
               "rows": [
                 {
                   "label": "Pro 包含版本活动与高难挑战",
-                  "quote": "90 元 / 月，必须消耗历练点",
+                  "quote": "90 元 / 月",
                   "depth": 0,
                   "kind": "quote"
+                },
+                {
+                  "label": "必须消耗历练点",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
                 },
                 {
                   "label": "按约定服务清单中未完成项目退款",
@@ -3251,6 +3273,11 @@
               ]
             },
             {
+              "title": "第 9 ~ 11 层",
+              "level": 2,
+              "rows": []
+            },
+            {
               "title": "满星通关",
               "level": 3,
               "rows": [
@@ -3287,6 +3314,11 @@
               ]
             },
             {
+              "title": "第 12 层",
+              "level": 2,
+              "rows": []
+            },
+            {
               "title": "满星通关",
               "level": 3,
               "rows": [
@@ -3310,11 +3342,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "grouped-challenge"
         },
         {
           "title": "幻想真境剧诗",
           "sections": [
+            {
+              "title": "月谕模式 / 卓越模式",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "卓越模式至少需要 22 名符合条件角色；月谕模式至少需要 28 名。",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            },
             {
               "title": "完成挑战",
               "level": 3,
@@ -3340,6 +3385,11 @@
               ]
             },
             {
+              "title": "更低难度",
+              "level": 2,
+              "rows": []
+            },
+            {
               "title": "完成挑战",
               "level": 3,
               "rows": [
@@ -3360,16 +3410,11 @@
                   "quote": "5 元 / 期",
                   "depth": 0,
                   "kind": "quote"
-                },
-                {
-                  "label": "卓越模式至少需要 22 名符合条件角色；月谕模式至少需要 28 名。",
-                  "quote": "说明",
-                  "depth": 0,
-                  "kind": "note"
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "grouped-challenge"
         },
         {
           "title": "幽境危战",
@@ -3488,7 +3533,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "presentation": "difficulty-list"
         }
       ]
     },

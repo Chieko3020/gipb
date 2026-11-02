@@ -1,17 +1,17 @@
 ---
-import { money, promotionalMilli, quoteMilli, type PriceDocument } from '../data/model';
-interface Props { document: PriceDocument; showTitle?: boolean; discount?: boolean; }
-const { document: doc, showTitle = true, discount = false } = Astro.props;
+import type {PriceDocument} from '../data/model';
+import {sectionTree} from '../data/price-document';
+import PriceSection from './PriceSection.astro';
+interface Props {document:PriceDocument;showTitle?:boolean;discount?:boolean}
+const {document:doc,showTitle=true,discount=false}=Astro.props;
+let sections=sectionTree(doc.sections);
+if(doc.presentation==='difficulty-list') {
+ const initial=sections.filter(section=>section.title==='价目明细');
+ const difficulties=sections.filter(section=>section.title!=='价目明细');
+ sections=[...initial,{title:'各难度报价',level:2,rows:difficulties.flatMap(section=>section.rows.map(row=>row.kind==='note'?row:{...row,label:row.label.trim()===section.title.trim()?section.title:`${section.title}（${row.label}）`,depth:0})),children:[]}];
+}
 ---
 <article class="price-document">
-  {showTitle && <h2 class="document-title">{doc.title}</h2>}
-  {doc.sections.map(section => <section class="price-section">
-    {section.title !== '价目明细' && <h3>{section.title}</h3>}
-    <p class="table-scroll-hint">左右滑动查看完整表格</p><div class="table-scroll" tabindex="0" role="region" aria-label={`${doc.title} ${section.title}`}>
-      <table class="price-table">
-        <thead><tr><th scope="col">服务 / 包含内容</th><th scope="col">价格 / 说明</th></tr></thead>
-        <tbody>{section.rows.map(row => <tr class:list={[`depth-${Math.min(row.depth, 3)}`, row.kind]}><td>{row.depth > 0 && <span class="row-branch" aria-hidden="true">{row.depth > 1 ? '·' : '↳'}</span>}{row.label}</td><td>{row.quote}{discount && row.kind !== 'note' && <span class="discount-label">九折 ¥{money(promotionalMilli(quoteMilli(row.quote)))}</span>}</td></tr>)}</tbody>
-      </table>
-    </div>
-  </section>)}
+{showTitle&&<h2 class="document-title">{doc.title}</h2>}
+{sections.map(node=><PriceSection node={node} discount={discount} groupedChallenge={doc.presentation==='grouped-challenge'} documentTitle={doc.title}/>)}
 </article>
