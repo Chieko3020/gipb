@@ -7,3 +7,5 @@ web/.astro/
 .env.*
 *.log
 .DS_Store
+
+images/*.png

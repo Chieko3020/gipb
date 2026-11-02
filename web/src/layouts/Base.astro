@@ -1,0 +1,24 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+interface Props { title?: string; description?: string; }
+const {title = 'Struna · 原神个人代肝', description = 'Struna 的原神个人代肝服务。日常、高难、任务、地图探索、养成与采集，明细清楚，全程人工，仅支持天空岛。'} = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><meta name="description" content={description} /><meta name="theme-color" content="#f6f6ee" /><link rel="icon" type="image/svg+xml" href="/favicon.svg" /><link rel="canonical" href={new URL(path, Astro.site)} /><meta property="og:type" content="website" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:image" content={new URL('/images/hero.webp', Astro.site)} /><title>{title}</title></head><body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header"><div class="nav-shell"><a class="brand" href="/" aria-label="Struna 首页"><span class="brand-mark"><Icon name="compass" size={24} /></span><span>STRUNA<small>原神个人代肝</small></span></a><nav aria-label="主导航"><a class:list={[{active: path === '/'}]} aria-current={path === '/' ? 'page' : undefined} href="/">首页</a><a class:list={[{active: path.startsWith('/pricing/')}]} aria-current={path === '/pricing/' ? 'page' : undefined} href="/pricing/">服务与定价</a><a href="/#service-notes">服务说明</a></nav><a class="nav-contact" href="#contact">联系我 <Icon name="arrow" size={16} /></a></div></header>
+<main id="main"><slot /></main>
+<footer class="site-footer"><div class="footer-top"><a class="brand" href="/"><span class="brand-mark"><Icon name="compass" size={23} /></span><span>STRUNA<small>把时间留给你喜欢的旅程</small></span></a><div class="footer-links"><a href="/pricing/">完整价目</a><a href="/downloads/full-price-list.png" download="Struna-原神完整价目表.png">下载价目长图</a><a href="https://b23toy.chieko3020.cn/#/" target="_blank" rel="noopener noreferrer">防骗答题</a></div></div><div class="footer-bottom"><p>© {new Date().getFullYear()} Struna · 个人代肝服务，仅支持官方天空岛</p><p>非官方服务网站 · 场景为主题插画</p></div></footer>
+<div class="copy-toast" role="status" aria-live="polite"></div>
+<script>
+  const toast = document.querySelector<HTMLElement>('.copy-toast');
+  let timer: ReturnType<typeof setTimeout>;
+  const notify = (text: string) => { if (!toast) return; clearTimeout(timer); toast.textContent = text; toast.classList.add('visible'); timer = setTimeout(() => toast.classList.remove('visible'), 3500); };
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+    const value = button.dataset.copy || '';
+    try { if (!navigator.clipboard?.writeText) throw new Error('clipboard unavailable'); await navigator.clipboard.writeText(value); notify(`已复制：${value}`); }
+    catch { notify(`复制未成功，请手动复制：${value}`); }
+  }));
+</script>
+</body></html>

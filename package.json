@@ -1,0 +1,14 @@
+{
+  "name": "gipb",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "check": "npm --prefix web run check",
+    "preview": "npm --prefix web run preview",
+    "test": "npm --prefix web run test",
+    "export:prices": "npm --prefix web run export:prices"
+  }
+}

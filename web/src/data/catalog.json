@@ -1,0 +1,4269 @@
+{
+  "updated": "2026-11-02",
+  "name": "Struna",
+  "regions": [
+    {
+      "id": "mondstadt",
+      "name": "蒙德",
+      "tagline": "风与自由之城",
+      "element": "Anemo",
+      "mainMilli": 60000,
+      "mapMilli": 420000,
+      "totalMilli": 480000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "60 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "序章 第一幕 : 捕风的异乡人",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "序章 第二幕 : 为了没有眼泪的明天",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "序章 第三幕 : 巨龙与自由之歌",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "420 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳、全部技忆团块及供奉满级所需摹忆因子",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              },
+              {
+                "label": "收集全部技忆团块，并补充宝箱产出的摹忆因子使供奉满级",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部风神瞳",
+                "quote": "30 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取绯红玉髓，数量可将供奉提升至 8 级",
+                "quote": "30 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取全部空之神殿技忆团块，并补充宝箱产出的摹忆因子使供奉满级",
+                "quote": "25 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "技忆团块共 30 个；供奉所需因子包含宝箱产出",
+                "quote": "包含",
+                "depth": 1,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "title": "1.0 蒙德地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "120 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "坠星山谷",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "明冠山地",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "苍风高地",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "风啸山坡",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含风神瞳",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "1.2",
+          "title": "1.2 雪山地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "120 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "龙脊雪山",
+                  "quote": "70 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "获取绯红玉髓，数量可将供奉提升至 8 级",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 山中之物",
+                  "quote": "20 元",
+                  "depth": 1,
+                  "kind": "quote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "6.5",
+          "title": "6.5 风息山 & 空之神殿地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "180 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "风息山",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "空之神殿",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成山中好长日系列任务",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "序章：魔山",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "第一章：天堂",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "第二章：地狱",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "第三章：审判",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含全部 30 个技忆团块，并补充宝箱产出的摹忆因子使供奉满级",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/mondstadt.webp"
+    },
+    {
+      "id": "liyue",
+      "name": "璃月",
+      "tagline": "山海之间，契约之港",
+      "element": "Geo",
+      "mainMilli": 200000,
+      "mapMilli": 620000,
+      "totalMilli": 820000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "200 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "第一章 第一幕 : 浮世浮生千岩间",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第一章 第二幕 : 辞行久远之躯",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第一章 第三幕 : 迫近的客星",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "世界任务 : 拾枝者·戴因斯雷布",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第一章 第四幕 : 我们终将重逢",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "间章 第一幕 : 风起鹤归",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二章 第四幕 : 回响渊底的安魂曲",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "间章 第二幕 : 危途疑踪",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "620 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳、流明晶石、苍灵鲤",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部岩神瞳",
+                "quote": "50 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取层岩巨渊·地下矿区流明晶石",
+                "quote": "40 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取沉玉谷全部苍灵鲤",
+                "quote": "30 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "title": "1.0 璃月地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "250 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "碧水原",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "珉林",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "琼玑野",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "云来海",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "璃沙郊",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含岩神瞳",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "2.6",
+          "title": "2.6 层岩巨渊地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "190 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "层岩巨渊·地上部分",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "层岩巨渊·地下矿区",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含流明晶石",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成任务 层岩巨渊深游记系列",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "接单前需已完成相关魔神任务，具体进度提前确认",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "4.4",
+          "title": "4.4 沉玉谷地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "180 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "沉玉谷·上谷",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "沉玉谷·南陵",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "来歆山",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含苍灵鲤",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成任务 沉玉祝珑及相关探索任务",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含赤望所居，锦落云程、攸望三叠、哐哐锵锵王山行、古华书剑谱、秘谷侠隐",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "赤望所居，锦落云程解锁供奉",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/liyue.webp"
+    },
+    {
+      "id": "inazuma",
+      "name": "稻妻",
+      "tagline": "雷光与樱色的群岛",
+      "element": "Electro",
+      "mainMilli": 100000,
+      "mapMilli": 630000,
+      "totalMilli": 730000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "100 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "序幕 : 振袖秋风问红叶",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第一幕 : 不动鸣神，恒常乐土",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 无念无想，泡影断灭",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 千手百眼，天下人间",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "630 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳、键纹",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部雷神瞳",
+                "quote": "100 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取渊下宫全部键纹",
+                "quote": "40 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.0",
+          "title": "2.0 稻妻地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "210 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "鸣神岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "神无冢",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "八酝岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "神樱大祓",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "踏鞴物语",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "需要 7 个自然日完成，影响相关宝箱与神瞳探索",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "远吕羽氏遗事",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图雷神瞳",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "2.1",
+          "title": "2.1 稻妻地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "130 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "海祇岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "清籁岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "30 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "清籁逐雷记",
+                  "quote": "30 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图雷神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "2.2",
+          "title": "2.2 鹤观地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "130 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "鹤观",
+                  "quote": "70 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 雾海纪行系列",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "要求特别多的作家",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "倾听木簧笛的八音曲",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "雾海与树之祭",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "日轮与菅名山",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图雷神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "2.4",
+          "title": "2.4 渊下宫地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "160 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "渊下宫",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含键纹",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "月浴之渊",
+                  "quote": "30 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "止水之潘",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "白夜国晨昏记",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "窥见白夜",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "厄瑞玻斯的秘密",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/inazuma.webp"
+    },
+    {
+      "id": "sumeru",
+      "name": "须弥",
+      "tagline": "雨林与沙海的智慧",
+      "element": "Dendro",
+      "mainMilli": 250000,
+      "mapMilli": 1160000,
+      "totalMilli": 1410000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "250 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "第一幕 : 穿越烟帷与暗林",
+                "quote": "45 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 千朵玫瑰带来的黎明",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 迷梦与空幻与欺骗",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第四幕 : 赤土之王与三朝圣者",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第五幕 : 虚空鼓动，劫火高扬",
+                "quote": "45 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "间章 第三幕 : 倾落伽蓝",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第六幕 : 卡利贝尔",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "1160 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳、兰那罗、圣章石、净光翎",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其他服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部草神瞳",
+                "quote": "150 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "找到雨林地区全部 76 个 兰那罗",
+                "quote": "60 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取沙漠地区全部圣章石",
+                "quote": "40 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取沙漠地区全部净光翎",
+                "quote": "40 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.0",
+          "title": "3.0 须弥雨林地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "580 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "道成林",
+                  "quote": "70 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "护世森",
+                  "quote": "70 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "二净甸",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "善见地",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "阿陀河谷",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "桓那兰那",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "失落的苗圃",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 森林书系列",
+                  "quote": "140 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "林中奇遇",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "梦中的苗圃·上",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "愿为一炊之梦",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "通往黯道的曲调",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "揭示兽径的曲调",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "新芽迸发的曲调",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "水天供书",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "正法炬书",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "吉祥具书",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "梦中的苗圃·下",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "失梦的苗圃",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图草神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "3.1",
+          "title": "3.1 须弥沙漠地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "250 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "上风蚀地",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "下风蚀地",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "列柱沙原",
+                  "quote": "70 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 黄金梦乡、旧语新知及探索所需权能解锁",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "沙海迷踪",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "室内派考古入门",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "阿赫玛尔的秘密",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "热砂之梦",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "二重证据（包含再生之间、气息之间等完整权能解锁）",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "索赫尔的心愿",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图草神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "3.4",
+          "title": "3.4 须弥沙漠地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "160 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "千壑沙地",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 比勒琪丝的哀歌及相关探索任务",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "流沙如泪的神殿",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "埋葬丰饶的沙丘（上、中、下）",
+                  "quote": "30 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含智慧筑屋，凿成七柱、永恒的葱茏之梦",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "失而复得者一同欢喜",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完整猎鹰系列",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含「猎鹰」塔德菈、鹰猎、折翼的猎鹰",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "已逝去的末日",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "仇敌仿佛众水翻腾…",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图草神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含探索所需新增权能解锁，不另收费",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "3.6",
+          "title": "3.6 须弥沙漠地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "170 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "荒石苍漠",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "浮罗囿",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务 善恶的赫瓦雷纳系列",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "彼时漫天异彩",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "锋刃林游增记",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "觉醒的正声",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "如是灵光悉示现",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "蒂尔·亚什特的赞歌",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图草神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含净光翎",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/sumeru.webp"
+    },
+    {
+      "id": "fontaine",
+      "name": "枫丹",
+      "tagline": "流水与歌剧的国度",
+      "element": "Hydro",
+      "mainMilli": 200000,
+      "mapMilli": 800000,
+      "totalMilli": 1000000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "200 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "第一幕 : 白露与黑潮的序诗",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 仿若无因飘落的轻雨",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 向深水中的晨星",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第四幕 : 谕示胎动的终焉之刻",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第五幕 : 罪人舞步旋",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第六幕 : 睡前故事",
+                "quote": "25 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "800 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部水神瞳",
+                "quote": "120 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "4.0",
+          "title": "4.0 枫丹地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "240 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "苍晶区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "白露区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "枫丹廷区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "海沫与流红的绘染",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "梦与赭黄色的渐变",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "心与月蓝色的思念 + 「水仙十字大冒险」",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "「镜中的王国」 + 「假如她不再梦到你…」",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "水色潮痕 + 旧世遗音",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图水神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "4.1",
+          "title": "4.1 枫丹地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "180 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "黎翡区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "枫丹动能工程科学研究院区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "枫丹科学院纪事",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "未完成的喜剧",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "通往奇点之路",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "海渊封缠的乖离光",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图水神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "4.2",
+          "title": "4.2 枫丹地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "200 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "莫尔泰区",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "伊黎耶林区",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "藻海的寻踪",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含前置任务「最初的事实」，为「未完成的喜剧」后续",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "救世者的守灵",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "大梦的醒转 + 溪舟的尾波",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "伊黎耶的野精灵",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "流浪汉与小屁孩 + 红与黑",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "问题与答案",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图水神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "4.6",
+          "title": "4.6 枫丹地图 & 旧日之海 地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "180 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "诺思托伊区",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "旧日之海",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "诡镇之梦",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "海魔王的宫殿",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "被缚的囚徒",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "法沙利亚狂想曲",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "安魂曲",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图水神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/fontaine.webp"
+    },
+    {
+      "id": "natlan",
+      "name": "纳塔",
+      "tagline": "烈焰与群山的旅途",
+      "element": "Pyro",
+      "mainMilli": 270000,
+      "mapMilli": 800000,
+      "totalMilli": 1070000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "270 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "第一幕 : 荣花与炎日之途",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 黑石湮落白石下",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 镜与谜烟的彼方",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第四幕 : 命定将焚的虹光",
+                "quote": "40 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "幕间 : 万火归一",
+                "quote": "20 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第五幕 : 炽烈的还魂诗",
+                "quote": "40 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第六幕 : 你存在的时空",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "间章 第四幕 : 悖理",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "800 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部火神瞳",
+                "quote": "150 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "5.0",
+          "title": "5.0 纳塔地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "250 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "坚岩隘谷",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "踞石山",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "涌流地",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "万火之瓯",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "迷林之子 + 群山的影子 + 火中取梦的故事",
+                  "quote": "25 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "勇敢者的仪式 + 自过往的启示 + 将行之路",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "熟是生非 + 合成台疑案",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图火神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "5.2",
+          "title": "5.2 纳塔地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "200 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "镜璧山",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "翘枝崖",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "奥奇卡纳塔",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "被灰烬掩埋的城市",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "遥望苍天之梦",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "天蛇颤动+受选者的诺言",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "浮羽之滨的迷局",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图火神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "5.5",
+          "title": "5.5 纳塔地图 & 远古圣山 地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "210 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "安饶之野",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "远古圣山",
+                  "quote": "90 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "觐山之路+古遗迹的调查者",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "朝向炎崖之路",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "荒落之城的记述人",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "溯火而归的终局",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "碎岩及其往事",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图火神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "5.8",
+          "title": "5.8 纳塔地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "140 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "悠悠度假村",
+                  "quote": "80 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "出发！无忧无虑的度假之旅？",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "畅玩！举目之处皆为画布！",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "惊遇！等待众人的将是…？",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "收幕！将夏夜染作缤纷！",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "流彩的踪迹",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "闪耀！皮皮潘偶像大赛！",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "最后的特诺奇兹托克人",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/natlan.webp"
+    },
+    {
+      "id": "nod-krai",
+      "name": "挪德卡莱",
+      "tagline": "月光照见北境群岛",
+      "element": "Lunar",
+      "mainMilli": 400000,
+      "mapMilli": 570000,
+      "totalMilli": 970000,
+      "discountMilli": null,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "400 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "空月之歌 序奏 : 归途",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第一幕 : 雪浪与苍林之舞",
+                "quote": "40 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 尘与灯的挽歌",
+                "quote": "40 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 不存在的国土",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第四幕 : 回望湮灭的月光",
+                "quote": "45 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第五幕 : 终北的夜行诗",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第六幕 : 散于晨雾的月芒",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第七幕 : 如果在冬夜，一个旅人",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第八幕 : 真实之月",
+                "quote": "40 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第九幕 : 身土坏空，五蕴识转",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第十幕 : 道成千壑，因果异灭",
+                "quote": "35 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "570 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部月神瞳",
+                "quote": "120 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "6.0",
+          "title": "6.0 挪德卡莱地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "210 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "伦波岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "希汐岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "帕哈岛",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "是严谨派还是悟性派？",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "告密的心+浪底的低语",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "鞋匠的孩子总是光脚",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "空寂的色彩",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "转行总是令人焦虑",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "飞向天空的约定",
+                  "quote": "5 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "月谕的半步舞",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图月神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "6.3",
+          "title": "6.3 挪德卡莱地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "210 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "逐浪野",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "虚海望",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "烟硌山峰",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "60 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "夜巡的先声",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "多鲁德的长诗+异时的流星",
+                  "quote": "20 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "物归原主",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "寒鸦的系谱",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "以罪行惩戒罪人",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图月神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "version": "6.7",
+          "title": "6.7 挪德卡莱地图 & 霜月 地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "150 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "杜南纳深坑",
+                  "quote": "10 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "月之高地",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "月荡海",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "月之暗面",
+                  "quote": "10 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "50 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "先驱",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "天外来客·上",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "天外来客·下",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "望月者计划",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "包含当前地图月神瞳",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/nod-krai.webp"
+    },
+    {
+      "id": "snezhnaya",
+      "name": "至冬",
+      "tagline": "雪原深处的全新旅程",
+      "element": "Cryo",
+      "mainMilli": 120000,
+      "mapMilli": 265000,
+      "totalMilli": 385000,
+      "discountMilli": 352500,
+      "main": {
+        "title": "主线任务",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "120 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "第一幕 : 无神怜爱的雪国",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第二幕 : 死魂灵的夜曲",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第三幕 : 白夜似梦初醒",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              },
+              {
+                "label": "第四幕 : 往冥府的安魂歌",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "mapSummary": {
+        "title": "地图探索 截至 7.0 版本",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "总计",
+                "quote": "265 元",
+                "depth": 0,
+                "kind": "total"
+              },
+              {
+                "label": "包含满探索度、神瞳、影生翼滴、枪械蓝图",
+                "quote": "说明",
+                "depth": 0,
+                "kind": "note"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "title": "其它服务 截至 7.0 版本",
+        "sections": [
+          {
+            "title": "价目明细",
+            "level": 2,
+            "rows": [
+              {
+                "label": "获取全部冰神瞳",
+                "quote": "30 元",
+                "depth": 0,
+                "kind": "quote"
+              },
+              {
+                "label": "获取全部影生翼滴",
+                "quote": "30 元",
+                "depth": 0,
+                "kind": "quote"
+              }
+            ]
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "7.0",
+          "title": "7.0 至冬地图探索",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "总计",
+                  "quote": "265 元",
+                  "depth": 0,
+                  "kind": "total"
+                },
+                {
+                  "label": "古兽冰原",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "焰羽谷",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "永凝冻土",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "霜殛寒峰",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "白桦雪葬地",
+                  "quote": "40 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "完成任务",
+                  "quote": "65 元",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "在生命的寓所",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "爱憎的赫斯珀利德斯",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "一边是宫殿一边是陵阙",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "卑劣者的穷街陋巷",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "她的宫殿正坍塌向风雪",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "必要聚所任务",
+                  "quote": "15 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "雪原上的猎手、影域的遗留",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "如汐歌幽诉之地",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "潮自回声，未谢幕者",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含当前地图冰神瞳、影生翼滴与枪械蓝图",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "image": "/images/snezhnaya.webp"
+    }
+  ],
+  "services": [
+    {
+      "id": "daily",
+      "name": "日常代理",
+      "en": "DAILY CARE",
+      "description": "委托、树脂与版本活动，按你的节奏照料旅程。",
+      "teaser": "0.6 元 / 日起",
+      "icon": "sun",
+      "image": "mondstadt",
+      "docs": [
+        {
+          "title": "日常代理服务",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "若无特别说明，一个月为 30 日",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "完成每日委托",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "完成每日委托",
+                  "quote": "0.6 元 / 日，18 元 / 月",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "可以指定接取地区",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "仅完成每日 4 个委托任务，不消耗历练点与原粹树脂",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "消耗原粹树脂 ",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "消耗原粹树脂 ",
+                  "quote": "0.6 元 / 日，18 元 / 月",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "可以指定消耗去向，包括 ：",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "角色天赋升级材料副本",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "武器等级突破材料副本",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "圣遗物副本",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "每周征伐领域 Boss，即周本",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "世界 Boss",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "启示之花/藏金之花，获取经验书/摩拉",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "幽境危战紊乱地脉花，获取指定圣遗物",
+                  "quote": "包含",
+                  "depth": 2,
+                  "kind": "note"
+                },
+                {
+                  "label": "仅满足紊乱爆发期及账号条件时可指定，其它时间选择其它树脂用途",
+                  "quote": "包含",
+                  "depth": 3,
+                  "kind": "note"
+                },
+                {
+                  "label": "以当日首次登录时可用树脂计算，消耗至小于 20 点;",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "Basic 日常代理",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "Basic 日常代理",
+                  "quote": "1 元 / 日， 30 元 / 月",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "若消耗历练点",
+                  "quote": "0.8 元 / 日，24 元 / 月",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "包含服务 ",
+              "level": 4,
+              "rows": [
+                {
+                  "label": "完成每日委托",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "消耗原粹树脂",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "每日领取一次探索派遣",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成每日以及每周纪行任务",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "尘歌壶洞天宝钱领取与兑换",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "使用前瞻兑换码",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "Plus 包含版本活动",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "Plus 包含版本活动",
+                  "quote": "50 元 / 月，必须消耗历练点",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "包含服务 ",
+              "level": 4,
+              "rows": [
+                {
+                  "label": "完成每日委托",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "消耗原粹树脂",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "每日领取一次探索派遣",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成每日以及每周纪行任务",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "尘歌壶洞天宝钱领取与兑换",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "使用前瞻兑换码",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成版本限时活动",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含角色试用关卡",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "地图探索与主线剧情限时奖励活动除外",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "Pro 包含版本活动与高难挑战",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "Pro 包含版本活动与高难挑战",
+                  "quote": "90 元 / 月，必须消耗历练点",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "按约定服务清单中未完成项目退款",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "详情跳转至高难挑战定价页面",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "包含服务 ",
+              "level": 4,
+              "rows": [
+                {
+                  "label": "完成每日委托",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "消耗原粹树脂",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "每日领取一次探索派遣",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成每日以及每周纪行任务",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "尘歌壶洞天宝钱领取与兑换",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "使用前瞻兑换码",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "完成版本限时活动",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "包含角色试用关卡",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "地图探索与主线剧情限时奖励活动除外",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "深境螺旋 9 ~ 12 层满星",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "幻想真境剧诗完成 月谕模式 / 卓越模式",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "不包含获取全部星章，如需要则另行协商",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "若不满足对应挑战级别要求，向下兼容，以可挑战的最高难度为准",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                },
+                {
+                  "label": "幽境危战通过难度 1 ~ 3",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                },
+                {
+                  "label": "更高难度的挑战需要另行协商",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endgame",
+      "name": "高难挑战",
+      "en": "ENDGAME",
+      "description": "深境螺旋、幻想真境剧诗与幽境危战。",
+      "teaser": "按项目与难度计费",
+      "icon": "star",
+      "image": "inazuma",
+      "docs": [
+        {
+          "title": "深境螺旋",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "第 9 ~ 12 层满星通关",
+                  "quote": "15 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "满星通关",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "每间",
+                  "quote": "1 元，每层 3 元",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "三层合计",
+                  "quote": "9 元",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "完成挑战",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "每间",
+                  "quote": "0.5 元，每层 1.5 元",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "三层合计",
+                  "quote": "4.5 元",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "满星通关",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "每间",
+                  "quote": "2 元，三间总计 6 元",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "完成挑战",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "每间",
+                  "quote": "1 元，三间总计 3 元",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "幻想真境剧诗",
+          "sections": [
+            {
+              "title": "完成挑战",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "完成挑战",
+                  "quote": "25 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "附加项目",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "获取全部星章，加价",
+                  "quote": "5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "完成挑战",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "完成挑战",
+                  "quote": "20 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "附加项目",
+              "level": 3,
+              "rows": [
+                {
+                  "label": "获取全部星章，加价",
+                  "quote": "5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "卓越模式至少需要 22 名符合条件角色；月谕模式至少需要 28 名。",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "幽境危战",
+          "sections": [
+            {
+              "title": "价目明细",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 1 ~ 3 全部通过",
+                  "quote": "5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "难度 1 ~ 4 全部通过",
+                  "quote": "10 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "难度 4 及以上需协商，不保证通过率，若未完成单独退款",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "难度 1 普通",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 1 普通",
+                  "quote": "1.5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 2 进阶",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 2 进阶",
+                  "quote": "1.5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 3 困难",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 3 困难",
+                  "quote": "2 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 4 险恶",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 4 险恶",
+                  "quote": "5 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 5 无畏",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 5 无畏",
+                  "quote": "8 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 6 绝境",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "难度 6 绝境",
+                  "quote": "8 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "难度 6 绝境极限目标挑战",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "绝境通关基础上额外",
+                  "quote": "8 元 / 期，合计 16 元 / 期",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "玩家社区也称“难度 7”，并非官方难度编号",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explore",
+      "name": "地图探索",
+      "en": "WORLD EXPLORATION",
+      "description": "八地区地图、开图任务与神瞳收集，逐项清楚列示。",
+      "teaser": "八地区详细价目",
+      "icon": "compass",
+      "image": "liyue",
+      "docs": []
+    },
+    {
+      "id": "sidequest",
+      "name": "其它任务",
+      "en": "STORIES & ENCOUNTERS",
+      "description": "传说任务、部族纪闻与邀约，为故事留出完整时间。",
+      "teaser": "30 元 / 幕或组",
+      "icon": "book",
+      "image": "fontaine",
+      "docs": []
+    },
+    {
+      "id": "cultivate",
+      "name": "养成代理",
+      "en": "CHARACTER GROWTH",
+      "description": "角色、武器与天赋养成，包含补齐所需材料。",
+      "teaser": "天赋 5 元 / 个起",
+      "icon": "leaf",
+      "image": "sumeru",
+      "docs": [
+        {
+          "title": "养成代理",
+          "sections": [
+            {
+              "title": "角色",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "等级由 1 级提升至 90 级",
+                  "quote": "30 元 / 位",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "天赋由 1 级提升至 9 级",
+                  "quote": "5 元 / 个天赋",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "由 1 级 提升至 10 级",
+                  "quote": "8 元 / 个天赋",
+                  "depth": 1,
+                  "kind": "quote"
+                },
+                {
+                  "label": "命之座额外提升不参加计算",
+                  "quote": "包含",
+                  "depth": 1,
+                  "kind": "note"
+                }
+              ]
+            },
+            {
+              "title": "武器",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "武器由 1 级提升至 90 级",
+                  "quote": "20 元 / 件",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "上述养成服务包含补齐所需材料。",
+                  "quote": "说明",
+                  "depth": 0,
+                  "kind": "note"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "name": "材料采集",
+      "en": "MATERIAL COLLECTION",
+      "description": "晶蝶、怪物素材、地区特产、矿石与木材。",
+      "teaser": "按种类与数量计费",
+      "icon": "crystal",
+      "image": "natlan",
+      "docs": [
+        {
+          "title": "材料采集",
+          "sections": [
+            {
+              "title": "晶蝶 ",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "晶蝶 ",
+                  "quote": "0.2 元 / 只",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "怪物掉落素材",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "白色品质",
+                  "quote": "0.1 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "绿色品质",
+                  "quote": "0.2 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "蓝色品质",
+                  "quote": "0.4 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "紫色品质",
+                  "quote": "0.5 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "角色突破特产材料 ",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "角色突破特产材料 ",
+                  "quote": "0.125 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "矿产",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "铁块 / 白铁块",
+                  "quote": "0.1 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "水晶块",
+                  "quote": "0.125 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                },
+                {
+                  "label": "武器锻造特殊矿石",
+                  "quote": "0.125 元 / 个",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            },
+            {
+              "title": "木材",
+              "level": 2,
+              "rows": [
+                {
+                  "label": "尘歌壶木材",
+                  "quote": "5 元 / 100 个",
+                  "depth": 0,
+                  "kind": "quote"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": {
+    "story": [
+      {
+        "character": "安柏",
+        "chapter": "小兔之章 第一幕",
+        "name": "风、勇气和翅膀",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "凯亚",
+        "chapter": "孔雀羽之章 第一幕",
+        "name": "海盗秘宝",
+        "prerequisite": "完成魔神任务 序章·第一幕「捕风的异乡人」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "丽莎",
+        "chapter": "沙漏之章 第一幕",
+        "name": "麻烦的工作",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "雷泽",
+        "chapter": "小狼之章 第一幕",
+        "name": "卢皮卡的意义",
+        "prerequisite": "完成安柏传说任务 小兔之章·第一幕「风、勇气和翅膀」；完成魔神任务 序章·第三幕「巨龙与自由之歌」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "迪卢克",
+        "chapter": "夜枭之章 第一幕",
+        "name": "暗夜英雄的不在场证明",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "可莉",
+        "chapter": "四叶草之章 第一幕",
+        "name": "真正的宝物",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "琴",
+        "chapter": "幼狮之章 第一幕",
+        "name": "骑士团长的一日假期",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "温迪",
+        "chapter": "歌仙之章 第一幕",
+        "name": "若你困于无风之地",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "莫娜",
+        "chapter": "映天之章 第一幕",
+        "name": "在此世的星空之外",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "阿贝多",
+        "chapter": "白垩之章 第一幕",
+        "name": "旅行者观察报告",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "优菈",
+        "chapter": "浪沫之章 第一幕",
+        "name": "浪花不再归海",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "杜林",
+        "chapter": "赤龙之章 第一幕",
+        "name": "名为故事的魔法",
+        "prerequisite": "完成魔神任务 空月之歌·第六幕「散于晨雾的月芒」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "法尔伽",
+        "chapter": "天狼之章 第一幕",
+        "name": "致予远征之人",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "洛恩",
+        "chapter": "狡兔之章 第一幕",
+        "name": "骑士之铭",
+        "prerequisite": "完成空月之歌·第四幕「回望湮灭的月光」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "香菱",
+        "chapter": "长杓之章 第一幕",
+        "name": "蒙德食遇之旅",
+        "prerequisite": "完成魔神任务 序章·第二幕「为了没有眼泪的明天」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "行秋",
+        "chapter": "锦织之章 第一幕",
+        "name": "江湖不问出处",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "达达利亚",
+        "chapter": "鲸天之章 第一幕",
+        "name": "独眼小宝总动员",
+        "prerequisite": "完成行秋传说任务 锦织之章·第一幕 江湖不问出处",
+        "priceMilli": 30000
+      },
+      {
+        "character": "钟离",
+        "chapter": "古闻之章 第一幕",
+        "name": "盐花",
+        "prerequisite": "完成魔神任务 第一章·第三幕「迫近的客星」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "钟离",
+        "chapter": "古闻之章 第二幕",
+        "name": "匪石",
+        "prerequisite": "完成魔神任务 第一章·第四幕「我们终将重逢」；完成钟离传说任务 古闻之章·第一幕「盐花」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "甘雨",
+        "chapter": "仙麟之章 第一幕",
+        "name": "云之海，人之海",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "魈",
+        "chapter": "金翅鹏王之章 第一幕",
+        "name": "槐柯胡蝶，傩佑之梦",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "胡桃",
+        "chapter": "引蝶之章 第一幕",
+        "name": "奈何蝶飞去",
+        "prerequisite": "完成魔神任务 第一章·第二幕「辞行久远之躯」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "夜兰",
+        "chapter": "幽客之章 第一幕",
+        "name": "棋生断处",
+        "prerequisite": "完成魔神任务 间章·第二幕 「危途疑踪」、；完成甘雨传说任务 仙麟之章·第一幕「云之海，人之海」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "白术",
+        "chapter": "悬壶之章 第一幕",
+        "name": "「医心」",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "闲云",
+        "chapter": "闲鹤之章 第一幕",
+        "name": "千里月明",
+        "prerequisite": "完成魔神任务间章·第一幕「风起鹤归」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "神里绫华",
+        "chapter": "雪鹤之章 第一幕",
+        "name": "鹤与白兔的诉说",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "宵宫",
+        "chapter": "琉金之章 第一幕",
+        "name": "如梦如电的隽永",
+        "prerequisite": "完成魔神任务 第二章·第一幕「不动鸣神，恒常乐土」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "宵宫",
+        "chapter": "琉金之章 第二幕",
+        "name": "拾星之旅",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "雷电将军",
+        "chapter": "天下人之章 第一幕",
+        "name": "影照浮世风流",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "雷电将军",
+        "chapter": "天下人之章 第二幕",
+        "name": "须臾百梦",
+        "prerequisite": "完成魔神任务 第二章·第三幕「千手百眼，天下人间」；完成雷电将军传说任务 天下人之章·第一幕「影照浮世风流」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "珊瑚宫心海",
+        "chapter": "眠龙之章 第一幕",
+        "name": "兵戈梦去，春草如茵",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "荒泷一斗",
+        "chapter": "天牛之章 第一幕",
+        "name": "赤金魂",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "八重神子",
+        "chapter": "仙狐之章 第一幕",
+        "name": "鸣神御祓祈愿祭",
+        "prerequisite": "完成魔神任务 第二章·第三幕「千手百眼，天下人间」；完成雷电将军传说任务 天下人之章·第二幕「须臾百梦」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "神里绫人",
+        "chapter": "神守柏之章 第一幕",
+        "name": "梧桐一叶落",
+        "prerequisite": "完成雷电将军传说任务 天下人之章·第一幕「影照浮世风流」 ；完成世界任务「千里之信」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "枫原万叶",
+        "chapter": "枫红之章 第一幕",
+        "name": "陌野不识故人",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "梦见月瑞希",
+        "chapter": "貘枕之章 第一幕",
+        "name": "食梦者的忧郁",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "提纳里",
+        "chapter": "郭狐之章 第一幕",
+        "name": "没有答案的课题",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "妮露",
+        "chapter": "睡莲之章 第一幕",
+        "name": "致智慧者",
+        "prerequisite": "完成魔神任务 第三章·第二幕「千朵玫瑰带来的黎明」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "赛诺",
+        "chapter": "金狼之章 第一幕",
+        "name": "沉沙归寂",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "赛诺",
+        "chapter": "金狼之章 第二幕",
+        "name": "守诺者",
+        "prerequisite": "完成魔神任务 第三章·第五幕「虚空鼓动，劫火高扬」；完成赛诺传说任务 金狼之章·第一幕「沉沙归寂」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "纳西妲",
+        "chapter": "智慧主之章 第一幕",
+        "name": "余温",
+        "prerequisite": "完成魔神任务第三章·第五幕「虚空鼓动，劫火高扬」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "纳西妲",
+        "chapter": "智慧主之章 第二幕",
+        "name": "归乡",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "艾尔海森",
+        "chapter": "天隼之章 第一幕",
+        "name": "乌合的虚像",
+        "prerequisite": "完成魔神任务第三章·第五幕 「虚空鼓动，劫火高扬」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "迪希雅",
+        "chapter": "蝎尾鬃狮之章 第一幕",
+        "name": "「狮之血」",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "林尼",
+        "chapter": "黑斑猫之章 第一幕",
+        "name": "被遗忘的怪盗",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "那维莱特",
+        "chapter": "潮涌之章 第一幕",
+        "name": "往日留痕",
+        "prerequisite": "完成魔神任务第四章·第四幕谕示胎动的终焉之刻",
+        "priceMilli": 30000
+      },
+      {
+        "character": "莱欧斯利",
+        "chapter": "守狱犬之章 第一幕",
+        "name": "于怨嗟之地重生",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "芙宁娜",
+        "chapter": "司颂之章 第一幕",
+        "name": "「水的女儿」",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "娜维娅",
+        "chapter": "野蔷薇之章 第一幕",
+        "name": "共渡潮落",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "千织",
+        "chapter": "丝切铗之章 第一幕",
+        "name": "当他们谈起今夜",
+        "prerequisite": "完成 第四章·第五幕「罪人舞步旋」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "阿蕾奇诺",
+        "chapter": "净炼火之章 第一幕",
+        "name": "炉火熄灭之际",
+        "prerequisite": "完成魔神任务 第四章·第五幕「罪人舞步旋」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "克洛琳德",
+        "chapter": "迅捷剑之章 第一幕",
+        "name": "夜色无声",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "希格雯",
+        "chapter": "海精之章 第一幕",
+        "name": "谎言的温度",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "艾梅莉埃",
+        "chapter": "香氛瓶之章 第一幕",
+        "name": "花债血偿",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "爱可菲",
+        "chapter": "香糕塔之章 第一幕",
+        "name": "珍上至珍",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "玛薇卡",
+        "chapter": "不败阳焰之章 第一幕",
+        "name": "正如那烈日",
+        "prerequisite": "完成魔神任务 第五章·第五幕「炽烈的还魂诗」",
+        "priceMilli": 30000
+      },
+      {
+        "character": "莉奈娅",
+        "chapter": "启喻鸟之章 第一幕",
+        "name": "飞向归羽声",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "丝柯克",
+        "chapter": "磷星之章 第一幕",
+        "name": "星与夜的低语",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      }
+    ],
+    "tribe": [
+      {
+        "character": "玛拉妮",
+        "chapter": "流泉所归之处 · 第一至三幕",
+        "name": "寻找神秘岛的人／神秘岛的传说／神秘岛之旅",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "基尼奇",
+        "chapter": "尤潘基的回火 · 第一至三幕",
+        "name": "维茨特兰的神秘访客／英雄的仪式／基尼奇的交易",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "希诺宁",
+        "chapter": "祈祝福愿，倾告嵴锋 · 第一至三幕",
+        "name": "嵴锋的异响／喑哑的回声／抑扬的吟咏",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "恰斯卡",
+        "chapter": "花之归尘，羽之将坠 · 第一至三幕",
+        "name": "特拉洛坎的失翼者／试炼前夜／枪与翼",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "茜特菈莉",
+        "chapter": "流淌着色彩的回忆 · 第一至三幕",
+        "name": "来自烟谜主的使命／传说中的「色彩」／七彩之战的真相",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "瓦雷莎",
+        "chapter": "蘑境菌奇 · 第一至三幕",
+        "name": "炽热的沃陆／果园小憩／田地里的蕈息",
+        "prerequisite": "按部族纪闻解锁顺序完成，接取进度提前沟通",
+        "priceMilli": 30000
+      }
+    ],
+    "hangout": [
+      {
+        "character": "诺艾尔",
+        "chapter": "第一幕",
+        "name": "骑士修行之道",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "诺艾尔",
+        "chapter": "第二幕",
+        "name": "骑士备考之道",
+        "prerequisite": "AR26、迫近的客星、第一幕全部结局",
+        "priceMilli": 30000
+      },
+      {
+        "character": "芭芭拉",
+        "chapter": "第一幕",
+        "name": "治愈的清泉",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "班尼特",
+        "chapter": "第一幕",
+        "name": "美妙旅程",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "迪奥娜",
+        "chapter": "第一幕",
+        "name": "猫与特调酒",
+        "prerequisite": "AR26、巨龙与自由之歌",
+        "priceMilli": 30000
+      },
+      {
+        "character": "重云",
+        "chapter": "第一幕",
+        "name": "寻妖觅邪记",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "北斗",
+        "chapter": "第一幕",
+        "name": "南十字闪耀时",
+        "prerequisite": "AR30、千手百眼，天下人间",
+        "priceMilli": 30000
+      },
+      {
+        "character": "五郎",
+        "chapter": "第一幕",
+        "name": "犬大将的特别行动",
+        "prerequisite": "AR40、千手百眼，天下人间、兵戈梦去，春草如茵",
+        "priceMilli": 30000
+      },
+      {
+        "character": "托马",
+        "chapter": "第一幕",
+        "name": "家政官的日常工作",
+        "prerequisite": "AR30、千手百眼，天下人间",
+        "priceMilli": 30000
+      },
+      {
+        "character": "早柚",
+        "chapter": "第一幕",
+        "name": "呜呼流·生长之术",
+        "prerequisite": "AR30、千手百眼，天下人间",
+        "priceMilli": 30000
+      },
+      {
+        "character": "凝光",
+        "chapter": "第一幕",
+        "name": "玉阁归客至",
+        "prerequisite": "AR28、风起鹤归",
+        "priceMilli": 30000
+      },
+      {
+        "character": "云堇",
+        "chapter": "第一幕",
+        "name": "弦歌知雅意",
+        "prerequisite": "AR28、风起鹤归",
+        "priceMilli": 30000
+      },
+      {
+        "character": "久岐忍",
+        "chapter": "第一幕",
+        "name": "帮派的日常事务",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "鹿野院平藏",
+        "chapter": "第一幕",
+        "name": "风暴捕物帐",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "珐露珊",
+        "chapter": "第一幕",
+        "name": "难解之结",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "莱依拉",
+        "chapter": "第一幕",
+        "name": "星本无言",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "卡维",
+        "chapter": "第一幕",
+        "name": "苦与幸的钟摆",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      },
+      {
+        "character": "凯亚",
+        "chapter": "第一幕",
+        "name": "鬼话与甜酒",
+        "prerequisite": "AR35、卡利贝尔、海盗秘宝",
+        "priceMilli": 30000
+      },
+      {
+        "character": "琳妮特",
+        "chapter": "第一幕",
+        "name": "猫与随机数",
+        "prerequisite": "需先解锁对应任务，接取条件请提前沟通",
+        "priceMilli": 30000
+      }
+    ]
+  },
+  "officialMap": "https://act.mihoyo.com/ys/app/interactive-map/index.html?lang=zh-cn#/map/",
+  "contacts": {
+    "wechat": "Struna0423",
+    "qq": "2994056620",
+    "email": "suzune@chieko3020.xyz"
+  },
+  "exploreNotes": [
+    "按优先级推进宝箱、神瞳、供奉物品、枪械蓝图、地灵龛与秘藏等收集。",
+    "摩拉堆用于补充探索度；未达到100%时继续补充或协商差价退款。",
+    "神瞳单项服务为截至所列版本全收集，包含供奉满级后的剩余物品。",
+    "地图套餐已包含的收集项目不重复计费；单独购买其它服务前请沟通账号进度。"
+  ]
+}

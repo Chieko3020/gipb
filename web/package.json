@@ -1,0 +1,24 @@
+{
+  "name": "gipb-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4327",
+    "build": "astro build",
+    "check": "astro check",
+    "preview": "astro preview --host 127.0.0.1 --port 4327",
+    "test": "node scripts/verify.mjs",
+    "export:prices": "node scripts/export-prices.mjs",
+    "optimize:images": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "playwright": "^1.58.0",
+    "sharp": "^0.35.5",
+    "typescript": "^5.9.3"
+  }
+}

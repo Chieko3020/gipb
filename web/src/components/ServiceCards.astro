@@ -1,0 +1,8 @@
+---
+import { catalog, serviceUrl } from '../data/model';
+import Icon from './Icon.astro';
+---
+<div class="service-grid">{catalog.services.map((service, i) => <a class="service-card" href={serviceUrl(service.id)}>
+  <div class="service-visual"><img src={`/images/${service.image}.webp`} alt="" loading="lazy" width="1536" height="1024" /><span class="service-number">0{i + 1}</span><span class="service-icon"><Icon name={service.icon} size={24} /></span></div>
+  <div class="service-card-body"><span class="eyebrow">{service.en}</span><h3>{service.name}<span><Icon name="arrow" size={22} /></span></h3><p>{service.description}</p><span class="service-teaser">{service.teaser}</span></div>
+</a>)}</div>

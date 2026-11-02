@@ -1,0 +1,14 @@
+---
+import { catalog } from '../data/model';
+import Icon from './Icon.astro';
+interface Props { compact?: boolean; }
+const { compact = false } = Astro.props;
+---
+<section id="contact" class:list={['contact-section', {compact}]} aria-labelledby="contact-title">
+  <div class="contact-intro"><span class="eyebrow">LET'S TALK</span><h2 id="contact-title">把想完成的旅程<br />交给 Struna</h2><p>告诉我服务器、账号进度与服务范围，<br class="desktop-only" />确认报价后，再安排你的旅程。</p><span class="contact-server"><span class="status-dot"></span>仅支持官方天空岛服务器</span></div>
+  <div class="contact-options">
+    <button class="contact-item" data-copy={catalog.contacts.wechat} type="button" aria-label={`复制微信 ${catalog.contacts.wechat}`}><span class="contact-label">微信 <small>WECHAT</small></span><strong>{catalog.contacts.wechat}</strong><span class="copy-icon"><Icon name="copy" size={18} /><span>复制</span></span></button>
+    <button class="contact-item" data-copy={catalog.contacts.qq} type="button" aria-label={`复制QQ ${catalog.contacts.qq}`}><span class="contact-label">QQ</span><strong>{catalog.contacts.qq}</strong><span class="copy-icon"><Icon name="copy" size={18} /><span>复制</span></span></button>
+    <a class="contact-item" href={`mailto:${catalog.contacts.email}`}><span class="contact-label">邮箱 <small>EMAIL</small></span><strong>{catalog.contacts.email}</strong><span class="copy-icon"><Icon name="arrow" size={20} /></span></a>
+  </div>
+</section>

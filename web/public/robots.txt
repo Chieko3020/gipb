@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gipb.chieko3020.cn/sitemap.xml
