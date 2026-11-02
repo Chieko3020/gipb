@@ -1,10 +1,10 @@
 ---
-import { catalog, money, regionUrl } from '../data/model';
+import { catalog, money, regionUrl, currentRegionTotal } from '../data/model';
 import Icon from './Icon.astro';
 ---
 <div class="region-grid">{catalog.regions.map((region, i) => <a class="region-card" href={regionUrl(region.id)}>
   <img src={region.image} alt={`${region.name}主题插画`} width="1536" height="1024" loading="lazy" />
   <span class="region-index">0{i+1} / {region.element.toUpperCase()}</span>
-  {region.discountMilli && <span class="region-offer">长期九折 · 7.0 部分</span>}
-  <div class="region-card-content"><span>{region.tagline}</span><h3>{region.name}</h3><div class="region-card-bottom"><strong>¥{money(region.discountMilli ?? region.totalMilli)}{region.discountMilli && <del>¥{money(region.totalMilli)}</del>}</strong><span>查看明细 <Icon name="arrow" size={17} /></span></div></div>
+  {region.discountMilli && <span class="region-offer">长期九折 · 指定版本</span>}
+  <div class="region-card-content"><span>{region.tagline}</span><h3>{region.name}</h3><div class="region-card-bottom"><strong>¥{money(currentRegionTotal(region))}{region.discountMilli && <del>¥{money(region.totalMilli)}</del>}</strong><span>查看明细 <Icon name="arrow" size={17} /></span></div></div>
 </a>)}</div>

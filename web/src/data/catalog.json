@@ -2621,10 +2621,10 @@
       "name": "至冬",
       "tagline": "雪原深处的全新旅程",
       "element": "Cryo",
-      "mainMilli": 120000,
+      "mainMilli": 180000,
       "mapMilli": 265000,
-      "totalMilli": 385000,
-      "discountMilli": 352500,
+      "totalMilli": 445000,
+      "discountMilli": 406500,
       "main": {
         "title": "主线任务",
         "sections": [
@@ -2634,7 +2634,7 @@
             "rows": [
               {
                 "label": "总计",
-                "quote": "120 元",
+                "quote": "180 元",
                 "depth": 0,
                 "kind": "total"
               },
@@ -2642,25 +2642,43 @@
                 "label": "第一幕 : 无神怜爱的雪国",
                 "quote": "30 元",
                 "depth": 1,
-                "kind": "quote"
+                "kind": "quote",
+                "version": "7.0"
               },
               {
                 "label": "第二幕 : 死魂灵的夜曲",
                 "quote": "30 元",
                 "depth": 1,
-                "kind": "quote"
+                "kind": "quote",
+                "version": "7.0"
               },
               {
                 "label": "第三幕 : 白夜似梦初醒",
                 "quote": "30 元",
                 "depth": 1,
-                "kind": "quote"
+                "kind": "quote",
+                "version": "7.1"
               },
               {
                 "label": "第四幕 : 往冥府的安魂歌",
                 "quote": "30 元",
                 "depth": 1,
-                "kind": "quote"
+                "kind": "quote",
+                "version": "7.1"
+              },
+              {
+                "label": "第七章 第五幕 : 坏灭肇始之时",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote",
+                "version": "7.2"
+              },
+              {
+                "label": "第七章 第六幕 : 寄自彼岸的昨日",
+                "quote": "30 元",
+                "depth": 1,
+                "kind": "quote",
+                "version": "7.2"
               }
             ]
           }
@@ -4265,5 +4283,13 @@
     "摩拉堆用于补充探索度；未达到100%时继续补充或协商差价退款。",
     "神瞳单项服务为截至所列版本全收集，包含供奉满级后的剩余物品。",
     "地图套餐已包含的收集项目不重复计费；单独购买其它服务前请沟通账号进度。"
-  ]
+  ],
+  "snezhnayaPromotion": {
+    "versions": [
+      "7.0",
+      "7.2"
+    ],
+    "numerator": 9,
+    "denominator": 10
+  }
 }
