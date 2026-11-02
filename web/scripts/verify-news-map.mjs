@@ -59,6 +59,10 @@ try{
    const summaryCurrent=await summary.locator('tbody tr td:last-child').allInnerTexts();
    check(`${device} ${route} summary discounted totals`,summaryCurrent.join('|')==='¥54|¥144|¥198');
    check(`${device} ${route} summary fits without inner scroll`,await summary.locator('.overview-table').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+   check(`${device} ${route} summary before main table`,await page.evaluate(()=>{
+    const summaryNode=document.querySelector('.news-summary'),mainNode=document.querySelector('[data-price-section="主线任务"]');
+    return Boolean(summaryNode&&mainNode&&(summaryNode.compareDocumentPosition(mainNode)&Node.DOCUMENT_POSITION_FOLLOWING));
+   }));
    if(route==='/news/'){
     const summaryOriginal=await summary.locator('tbody tr td:first-of-type').allInnerTexts();
     check(`${device} ${route} summary original totals`,summaryOriginal.join('|')==='¥60|¥160|¥220');
