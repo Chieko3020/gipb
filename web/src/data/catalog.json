@@ -2803,9 +2803,9 @@
       "tagline": "雪原深处的全新旅程",
       "element": "Cryo",
       "mainMilli": 180000,
-      "mapMilli": 425000,
-      "totalMilli": 605000,
-      "discountMilli": 544500,
+      "mapMilli": 385000,
+      "totalMilli": 565000,
+      "discountMilli": 508500,
       "main": {
         "title": "主线任务",
         "sections": [
@@ -2936,13 +2936,13 @@
               },
               {
                 "label": "7.2 版本总计",
-                "quote": "160 元",
+                "quote": "120 元",
                 "depth": 0,
                 "kind": "quote"
               },
               {
                 "label": "总计",
-                "quote": "425 元",
+                "quote": "385 元",
                 "depth": 0,
                 "kind": "total"
               },
@@ -3105,33 +3105,51 @@
               "rows": [
                 {
                   "label": "总计",
-                  "quote": "160 元",
+                  "quote": "120 元",
                   "depth": 0,
                   "kind": "total"
                 },
                 {
                   "label": "新基捷城",
-                  "quote": "50 元",
+                  "quote": "40 元",
                   "depth": 1,
                   "kind": "quote"
                 },
                 {
                   "label": "如翼之峰",
-                  "quote": "50 元",
+                  "quote": "40 元",
                   "depth": 1,
                   "kind": "quote"
                 },
                 {
-                  "label": "完成任务",
-                  "quote": "60 元",
+                  "label": "完成任务 晶流与石箱的古歌谣",
+                  "quote": "40 元",
                   "depth": 1,
                   "kind": "quote"
                 },
                 {
-                  "label": "具体任务待更新",
-                  "quote": "说明",
+                  "label": "长峡深处的晶石城",
+                  "quote": "10 元",
                   "depth": 2,
-                  "kind": "note"
+                  "kind": "quote"
+                },
+                {
+                  "label": "先使大地张开裂口",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "遗留悲响的旧街",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
+                },
+                {
+                  "label": "映向仇雠的镜影",
+                  "quote": "10 元",
+                  "depth": 2,
+                  "kind": "quote"
                 }
               ]
             }

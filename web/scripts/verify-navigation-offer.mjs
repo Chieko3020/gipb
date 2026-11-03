@@ -39,11 +39,12 @@ try{
     if(route==='/')assert.equal((await cell.innerText()).trim(),`${current} 元`,`${row.label} current only`);
     else {assert.ok((await cell.innerText()).includes(row.quote));assert.equal(await cell.locator('.discount-label').innerText(),`九折 ¥${current}`)}
    }
-   assert.ok((await card.innerText()).includes('具体任务待更新'));
+   assert.equal(quoteRows.length,17);
+   assert.ok(!(await card.innerText()).includes('具体任务待更新'));
    const summary=card.locator('.news-summary');
    assert.equal(await summary.locator('tbody tr').count(),3);
-   assert.deepEqual(await summary.locator('tbody tr td:last-child').allInnerTexts(),['¥54','¥144','¥198']);
-   if(route==='/news/')assert.deepEqual(await summary.locator('tbody tr td:first-of-type').allInnerTexts(),['¥60','¥160','¥220']);
+   assert.deepEqual(await summary.locator('tbody tr td:last-child').allInnerTexts(),['¥54','¥108','¥162']);
+   if(route==='/news/')assert.deepEqual(await summary.locator('tbody tr td:first-of-type').allInnerTexts(),['¥60','¥120','¥180']);
    else assert.equal(await summary.locator('tbody tr td').count(),3);
    if(route==='/'){
     assert.equal(await page.locator('.offer-card a').count(),1);assert.equal(await page.locator('.offer-card a').getAttribute('href'),'/pricing/explore/snezhnaya/');
@@ -54,11 +55,11 @@ try{
   await page.goto(server.url+'/service-notes/');assert.equal(await page.locator('h1').count(),1);assert.equal(await page.locator('.notes-grid article').count(),3);assert.equal(await page.locator('.notice-strip a').count(),1);assert.equal(await page.locator('#contact').count(),1);assert.equal(await page.locator('.breadcrumb a[href="/"]').count(),1);
   await page.screenshot({path:new URL(`${width}-service-notes.png`,evidence).pathname,fullPage:true});
  }
- for(const [route,amount] of [['/pricing/explore/snezhnaya/',544.5],['/pricing/explore/snezhnaya/story/',162],['/pricing/explore/snezhnaya/map/',382.5]]){
+ for(const [route,amount] of [['/pricing/explore/snezhnaya/',508.5],['/pricing/explore/snezhnaya/story/',162],['/pricing/explore/snezhnaya/map/',346.5]]){
   await page.goto(server.url+route);assert.equal(await page.locator('.summary-price strong').innerText(),`¥${amount}`);
  }
  await page.goto(server.url+'/pricing/explore/snezhnaya/story/');assert.equal(await page.locator('#version-7-1 .discount-label').count(),2);assert.ok((await page.locator('#version-7-1').innerText()).includes('54'));
- await page.goto(server.url+'/price-sheet/');assert.ok((await page.locator('body').innerText()).includes('544.5'));assert.ok((await page.locator('body').innerText()).includes('7.1主线：原价60元→54元'));
+ await page.goto(server.url+'/price-sheet/');assert.ok((await page.locator('body').innerText()).includes('508.5'));assert.ok((await page.locator('body').innerText()).includes('7.1主线：原价60元→54元'));
  assert.ok((await (await fetch(server.url+'/sitemap.xml')).text()).includes('/service-notes/'));
  await writeFile(new URL('results.json',evidence),JSON.stringify({pageVisits:results.length,results},null,2));
  console.log(`PASS: navigation/offer regression, ${results.length} route/width visits, original/current news prices, 7.1 and totals, moved notes, sitemap`);
