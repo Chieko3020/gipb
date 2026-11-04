@@ -83,43 +83,61 @@
       "rows": [
         {
           "label": "新基捷城",
-          "quote": "40 元",
+          "quote": "50 元",
           "depth": 1,
           "kind": "quote"
         },
         {
           "label": "如翼之峰",
-          "quote": "40 元",
+          "quote": "50 元",
           "depth": 1,
           "kind": "quote"
         },
         {
-          "label": "完成任务 晶流与石箱的古歌谣",
-          "quote": "40 元",
+          "label": "完成世界任务 晶流与石箱的古歌谣",
+          "quote": "60 元",
           "depth": 1,
           "kind": "quote"
         },
         {
           "label": "长峡深处的晶石城",
-          "quote": "10 元",
+          "quote": "20 元",
           "depth": 2,
           "kind": "quote"
         },
         {
           "label": "先使大地张开裂口",
-          "quote": "10 元",
+          "quote": "5 元",
           "depth": 2,
           "kind": "quote"
         },
         {
           "label": "遗留悲响的旧街",
-          "quote": "10 元",
+          "quote": "20 元",
           "depth": 2,
           "kind": "quote"
         },
         {
           "label": "映向仇雠的镜影",
+          "quote": "15 元",
+          "depth": 2,
+          "kind": "quote"
+        },
+        {
+          "label": "聚所任务",
           "quote": "10 元",
+          "depth": 1,
+          "kind": "quote"
+        },
+        {
+          "label": "覆于尘与雪",
+          "quote": "5 元",
+          "depth": 2,
+          "kind": "quote"
+        },
+        {
+          "label": "绿洲旁的美丽假日 + 酒瓶里的乌云",
+          "quote": "5 元",
           "depth": 2,
           "kind": "quote"
         }
