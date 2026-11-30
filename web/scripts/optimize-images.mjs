@@ -7,21 +7,32 @@ import { fileURLToPath } from 'node:url';
 // 合作记录截图：原图通常为手机长截图，保持原宽，仅转 WebP。
 const jobs = [
   { source: new URL('../../images/', import.meta.url), output: new URL('../public/images/', import.meta.url), width: 1672, quality: 84 },
-  { source: new URL('../../images/records/', import.meta.url), output: new URL('../public/images/records/', import.meta.url), width: 1080, quality: 84, manifest: true },
+  { source: new URL('../../images/records/', import.meta.url), output: new URL('../public/images/records/', import.meta.url), width: 1080, quality: 95, manifest: true, thumbs: true },
 ];
 
-for (const { source, output, width, quality, manifest } of jobs) {
+for (const { source, output, width, quality, manifest, thumbs } of jobs) {
   if (!existsSync(source)) continue;
   await mkdir(output, { recursive: true });
   for (const name of await readdir(source)) {
     if (!name.endsWith('.png')) continue;
     const input = new URL(name, source);
     const target = new URL(name.replace(/\.png$/, '.webp'), output);
-    if (existsSync(target)) {
-      const [sourceInfo, targetInfo] = await Promise.all([stat(input), stat(target)]);
-      if (targetInfo.mtimeMs >= sourceInfo.mtimeMs) continue;
+    const thumb = thumbs ? new URL(`thumbs/${name.replace(/\.png$/, '.webp')}`, output) : null;
+    const upToDate = existsSync(target) && (await stat(target)).mtimeMs >= (await stat(input)).mtimeMs;
+    if (upToDate) {
+      if (thumb && !existsSync(thumb)) {
+        await mkdir(new URL('thumbs/', output), { recursive: true });
+        await sharp(fileURLToPath(input)).resize({ width: 480, withoutEnlargement: true }).webp({ quality: 80, effort: 6 }).toFile(fileURLToPath(thumb));
+        console.log(`${name} (thumb)`);
+      }
+      continue;
     }
-    await sharp(fileURLToPath(input)).resize({ width, withoutEnlargement: true }).webp({ quality, effort: 6 }).toFile(fileURLToPath(target));
+    const image = sharp(fileURLToPath(input)).resize({ width, withoutEnlargement: true });
+    await image.webp({ quality, effort: 6 }).toFile(fileURLToPath(target));
+    if (thumb) {
+      await mkdir(new URL('thumbs/', output), { recursive: true });
+      await sharp(fileURLToPath(input)).resize({ width: 480, withoutEnlargement: true }).webp({ quality: 80, effort: 6 }).toFile(fileURLToPath(thumb));
+    }
     console.log(name);
   }
   if (manifest) {
@@ -31,7 +42,8 @@ for (const { source, output, width, quality, manifest } of jobs) {
       const target = new URL(name.replace(/\.png$/, '.webp'), output);
       if (!existsSync(target)) continue;
       const metadata = await sharp(fileURLToPath(target)).metadata();
-      entries.push({ file: name.replace(/\.png$/, '.webp'), width: metadata.width, height: metadata.height });
+      const thumb = new URL(`thumbs/${name.replace(/\.png$/, '.webp')}`, output);
+      entries.push({ file: name.replace(/\.png$/, '.webp'), width: metadata.width, height: metadata.height, thumb: existsSync(thumb) ? `thumbs/${name.replace(/\.png$/, '.webp')}` : null });
     }
     await writeFile(new URL('manifest.json', output), JSON.stringify(entries, null, 2) + '\n');
   }

@@ -14,7 +14,7 @@ const count = recordShots.length;
       <div class:list={['records-grid', { 'is-single': count === 1 }]}>
         {recordShots.map((shot, position) => (
           <button class="record-card" type="button" data-record data-src={shot.src} data-caption={`${shot.index} · ${shot.title}`} aria-label={`查看大图：${shot.title}`}>
-            <span class="record-thumb"><img src={shot.src} alt={`合作记录截图：${shot.title}`} width={shot.width} height={shot.height} loading={position < 2 ? 'eager' : 'lazy'} decoding="async" /><span class="record-veil" aria-hidden="true"></span></span>
+            <span class="record-thumb"><img src={shot.thumb ?? shot.src} alt={`合作记录截图：${shot.title}`} width={shot.width} height={shot.height} loading={position < 2 ? 'eager' : 'lazy'} decoding="async" /><span class="record-veil" aria-hidden="true"></span></span>
             <span class="record-meta"><span class="record-index">{shot.index}</span><span class="record-title">{shot.title}</span><span class="record-zoom">查看大图</span></span>
           </button>
         ))}

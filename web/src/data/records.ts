@@ -7,6 +7,7 @@ export interface RecordShot {
   title: string;
   width?: number;
   height?: number;
+  thumb?: string;
 }
 
 // 合作记录截图放在 images/records/，构建前由 optimize-images.mjs 转为 WebP。
@@ -15,22 +16,22 @@ export interface RecordShot {
 // 同时兼容在仓库根目录或 web/ 下启动构建的情况。
 const directory = [resolve(process.cwd(), 'public/images/records'), resolve(process.cwd(), 'web/public/images/records')].find((candidate) => existsSync(candidate)) ?? resolve(process.cwd(), 'public/images/records');
 
-const dimensions = (): Map<string, { width?: number; height?: number }> => {
+const dimensions = (): Map<string, { width?: number; height?: number; thumb?: string | null }> => {
   try {
-    const entries = JSON.parse(readFileSync(resolve(directory, 'manifest.json'), 'utf8')) as { file: string; width?: number; height?: number }[];
+    const entries = JSON.parse(readFileSync(resolve(directory, 'manifest.json'), 'utf8')) as { file: string; width?: number; height?: number; thumb?: string | null }[];
     return new Map(entries.map((entry) => [entry.file, entry]));
   } catch {
     return new Map();
   }
 };
 
-const parse = (file: string, position: number, sizes: Map<string, { width?: number; height?: number }>): RecordShot => {
+const parse = (file: string, position: number, sizes: Map<string, { width?: number; height?: number; thumb?: string | null }>): RecordShot => {
   const base = file.replace(/\.(webp|png|jpe?g)$/i, '');
   const matched = base.match(/^(\d+)[-_ ]+(.+)$/);
   const index = matched ? matched[1] : String(position + 1).padStart(2, '0');
   const title = (matched ? matched[2] : base).replace(/[_]+/g, ' ').trim();
   const size = sizes.get(file);
-  return { src: `/images/records/${file}`, index, title, width: size?.width, height: size?.height };
+  return { src: `/images/records/${file}`, thumb: size?.thumb ? `/images/records/${size.thumb}` : undefined, index, title, width: size?.width, height: size?.height };
 };
 
 const load = (): RecordShot[] => {
