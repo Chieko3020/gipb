@@ -5,6 +5,7 @@ import ServiceCards from '../components/ServiceCards.astro';
 import RegionCards from '../components/RegionCards.astro';
 import Contacts from '../components/Contacts.astro';
 import News from '../components/News.astro';
+import RecordStrip from '../components/RecordStrip.astro';
 ---
 <Base>
 <section class="hero">
@@ -15,6 +16,7 @@ import News from '../components/News.astro';
 </section>
 <section class="offer-wrap container" aria-labelledby="offer-title"><div class="offer-card"><img src="/images/snezhnaya.webp" alt="" width="1536" height="1024" loading="lazy" /><div class="offer-copy"><span class="eyebrow">SNEZHNAYA · SPECIAL OFFER</span><h2 id="offer-title">至冬的新旅程，<span>长期九折</span></h2><p>主线任务 7.0 / 7.1 / 7.2 长期九折。<br />地图探索 7.0 / 7.2 长期九折。</p><div class="offer-links"><a href="/pricing/explore/snezhnaya/">查看至冬价目 <Icon name="arrow" size={17} /></a></div></div><span class="offer-numeral">90<small>%</small><em>适用项目原价</em></span></div></section>
 <section class="section container" aria-labelledby="news-title"><News currentOnly /></section>
+<section class="section container" aria-labelledby="records-title"><div class="section-heading"><div><span class="eyebrow">SERVICE RECORDS</span><h2 id="records-title">合作记录</h2><p>真实委托的沟通与交付留存，按成交顺序归档。</p></div><a class="text-link" href="/records/">全部记录 <Icon name="arrow" size={18} /></a></div><RecordStrip /></section>
 <section class="section container" aria-labelledby="services-title"><div class="section-heading"><div><span class="eyebrow">WHAT I CAN HELP WITH</span><h2 id="services-title">六类服务，照料你的日常与远方</h2></div><a class="text-link" href="/pricing/">全部服务 <Icon name="arrow" size={18} /></a></div><ServiceCards /></section>
 <section class="world-section"><div class="container"><div class="section-heading"><div><span class="eyebrow">ACROSS TEYVAT</span><h2>从风起之地，到北境雪原</h2><p>八地区探索与任务明细，主线、地图、其它服务分别列价。</p></div><a class="text-link" href="/pricing/explore/">探索价目总览 <Icon name="arrow" size={18} /></a></div><RegionCards /><p class="illustration-note">地区图片为主题插画。地图范围可参考 <a href="https://act.mihoyo.com/ys/app/interactive-map/index.html?lang=zh-cn#/map/" target="_blank" rel="noopener noreferrer">官方大地图</a>。</p></div></section>
 

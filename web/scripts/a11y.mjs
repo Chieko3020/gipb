@@ -5,7 +5,7 @@ const server=await staticServer(), instance=await browser();const results=[];
 try{
  for(const [name,viewport] of [['desktop',{width:1440,height:1000}],['mobile',{width:390,height:844}]]){
   const context=await instance.newContext({viewport});const page=await context.newPage();
-  for(const route of ['/','/news/','/service-notes/','/pricing/sidequest/','/pricing/explore/snezhnaya/map/']){
+  for(const route of ['/','/news/','/records/','/service-notes/','/pricing/sidequest/','/pricing/explore/snezhnaya/map/']){
    await page.goto(server.url+route,{waitUntil:'networkidle'});
    const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();
    const violations=result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));

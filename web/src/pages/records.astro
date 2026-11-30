@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import Contacts from '../components/Contacts.astro';
+import { recordShots } from '../data/records';
+const count = recordShots.length;
+---
+<Base title="合作记录 · Struna 原神个人代肝" description="真实的原神代肝委托沟通与交付记录，按成交顺序归档，点开可查看完整截图。">
+<div class="container breadcrumb" aria-label="面包屑"><a href="/">首页</a><span>/</span><span aria-current="page">合作记录</span></div>
+<section class="page-heading container"><span class="eyebrow">SERVICE RECORDS</span><h1>合作记录<span class="heading-dot">.</span></h1><p>真实委托的沟通与交付留存，按成交顺序归档。点开任意一张，查看完整截图。</p><div class="page-pills"><span>全程人工</span><span>仅天空岛</span><span>{count} 份记录</span></div></section>
+
+<div class="container content-container">
+  {count > 0 ? (
+    <>
+      <div class:list={['records-grid', { 'is-single': count === 1 }]}>
+        {recordShots.map((shot, position) => (
+          <button class="record-card" type="button" data-record data-src={shot.src} data-caption={`${shot.index} · ${shot.title}`} aria-label={`查看大图：${shot.title}`}>
+            <span class="record-thumb"><img src={shot.src} alt={`合作记录截图：${shot.title}`} width={shot.width} height={shot.height} loading={position < 2 ? 'eager' : 'lazy'} decoding="async" /><span class="record-veil" aria-hidden="true"></span></span>
+            <span class="record-meta"><span class="record-index">{shot.index}</span><span class="record-title">{shot.title}</span><span class="record-zoom">查看大图</span></span>
+          </button>
+        ))}
+      </div>
+      <dialog id="record-lightbox" class="record-lightbox" aria-label="合作记录大图">
+        <div class="record-lightbox-bar"><span data-lightbox-caption></span><div class="record-lightbox-actions"><button type="button" data-lightbox-prev aria-label="上一张">上一张</button><button type="button" data-lightbox-next aria-label="下一张">下一张</button><button type="button" data-lightbox-close aria-label="关闭大图">关闭</button></div></div>
+        <div class="record-lightbox-stage"><img data-lightbox-image src={recordShots[0].src} alt="" /></div>
+        <p class="record-lightbox-hint">左右方向键切换 · Esc 关闭</p>
+      </dialog>
+    </>
+  ) : (
+    <div class="info-panel"><p>合作记录整理中，稍后更新。</p><a class="text-link" href="/pricing/">先看看服务与定价 <span aria-hidden="true">↗</span></a></div>
+  )}
+  <Contacts compact />
+</div>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#record-lightbox');
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-record]'));
+  if (dialog && cards.length) {
+    const image = dialog.querySelector<HTMLImageElement>('[data-lightbox-image]')!;
+    const caption = dialog.querySelector<HTMLElement>('[data-lightbox-caption]')!;
+    let current = 0;
+    const render = (index: number) => {
+      current = (index + cards.length) % cards.length;
+      const card = cards[current];
+      image.src = card.dataset.src || '';
+      image.alt = card.getAttribute('aria-label')?.replace('查看大图：', '合作记录截图：') || '';
+      caption.textContent = card.dataset.caption || '';
+    };
+    cards.forEach((card, index) => card.addEventListener('click', () => { render(index); dialog.showModal(); }));
+    dialog.querySelector('[data-lightbox-close]')?.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-lightbox-prev]')?.addEventListener('click', () => render(current - 1));
+    dialog.querySelector('[data-lightbox-next]')?.addEventListener('click', () => render(current + 1));
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') { event.preventDefault(); render(current - 1); }
+      if (event.key === 'ArrowRight') { event.preventDefault(); render(current + 1); }
+    });
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+  }
+</script>
+</Base>

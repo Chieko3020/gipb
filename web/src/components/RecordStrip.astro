@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+import { recordShots } from '../data/records';
+interface Props { limit?: number }
+const { limit = 3 } = Astro.props;
+const shots = recordShots.slice(0, limit);
+---
+{shots.length > 0 ? (
+  <div class:list={['record-strip', { 'is-single': shots.length === 1 }]}>
+    {shots.map((shot) => (
+      <a class="record-mini" href="/records/" aria-label={`查看合作记录：${shot.title}`}>
+        <img src={shot.src} alt={`合作记录：${shot.title}`} width={shot.width} height={shot.height} loading="lazy" decoding="async" />
+        <span class="record-mini-meta"><span class="record-mini-index">{shot.index}</span><span class="record-mini-title">{shot.title}</span><Icon name="arrow" size={15} /></span>
+      </a>
+    ))}
+  </div>
+) : (
+  <p class="record-empty">合作记录整理中，稍后更新。</p>
+)}

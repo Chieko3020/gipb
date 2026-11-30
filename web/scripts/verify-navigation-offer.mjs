@@ -7,10 +7,10 @@ assert.deepEqual(data.snezhnayaPromotion.mainVersions,['7.0','7.1','7.2']);
 assert.deepEqual(data.snezhnayaPromotion.mapVersions,['7.0','7.2']);
 const server=await staticServer(),instance=await browser(),results=[];
 const evidence=new URL('../../docs/codex/validation-navigation-offer/',import.meta.url);await mkdir(evidence,{recursive:true});
-const nav=[['首页','/'],['最近更新','/news/'],['服务与定价','/pricing/'],['服务说明','/service-notes/']];
+const nav=[['首页','/'],['最近更新','/news/'],['合作记录','/records/'],['服务与定价','/pricing/'],['服务说明','/service-notes/']];
 try{
  const page=await instance.newPage({reducedMotion:'reduce'});
- const routes=['/','/news/','/service-notes/','/pricing/',...data.services.map(s=>`/pricing/${s.id}/`),...data.regions.flatMap(r=>[`/pricing/explore/${r.id}/`,...['story','map','other'].map(p=>`/pricing/explore/${r.id}/${p}/`)])];
+ const routes=['/','/news/','/records/','/service-notes/','/pricing/',...data.services.map(s=>`/pricing/${s.id}/`),...data.regions.flatMap(r=>[`/pricing/explore/${r.id}/`,...['story','map','other'].map(p=>`/pricing/explore/${r.id}/${p}/`)])];
  for(const width of [320,390,760,1440]){
   await page.setViewportSize({width,height:1000});
   for(const route of [...new Set(routes)]){

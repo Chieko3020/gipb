@@ -10,8 +10,8 @@ assert.deepEqual([data.tasks.story.length,data.tasks.tribe.length,data.tasks.han
 assert.equal(data.services.length,6); assert.equal(data.regions.length,8);
 assert.ok(!JSON.stringify(data).includes('圣牌'),'Cancelled service remains in catalog');
 assert.ok(!JSON.stringify(data).includes('HTTP'),'Research diagnostic leaked into public catalog');
-const paths=['/','/pricing/',...data.services.map(s=>`/pricing/${s.id}/`),...data.regions.flatMap(r=>[`/pricing/explore/${r.id}/`,...['story','map','other'].map(part=>`/pricing/explore/${r.id}/${part}/`)])];
-assert.equal(new Set(paths).size,40);
+const paths=['/','/records/','/pricing/',...data.services.map(s=>`/pricing/${s.id}/`),...data.regions.flatMap(r=>[`/pricing/explore/${r.id}/`,...['story','map','other'].map(part=>`/pricing/explore/${r.id}/${part}/`)])];
+assert.equal(new Set(paths).size,41);
 const evidence=new URL('../../docs/codex/validation/',import.meta.url);await mkdir(evidence,{recursive:true});
 const server=await staticServer(), instance=await browser();
 const results=[], errors=[], links=new Set();
@@ -27,7 +27,7 @@ try {
    assert.equal(metrics.h1,1,`one h1 ${route}`);assert.ok(metrics.title.includes('Struna')||metrics.title.includes('STRUNA'),route);assert.ok(metrics.scroll<=metrics.width+1,`horizontal overflow ${device} ${route}: ${metrics.scroll}/${metrics.width}`);assert.deepEqual(metrics.images,[],`broken images ${route}`);
    for(const href of metrics.links) if(href.startsWith('/')&&!href.startsWith('//')) links.add(href);
    results.push({device,route,status:response.status(),title:metrics.title,viewport:metrics.width,documentWidth:metrics.scroll});
-   if(['/','/pricing/','/pricing/sidequest/','/pricing/explore/','/pricing/explore/snezhnaya/','/pricing/explore/snezhnaya/map/'].includes(route))await page.screenshot({path:new URL(`${device}-${route.replaceAll('/','-')||'home'}.png`,evidence).pathname,fullPage:true});
+   if(['/','/records/','/pricing/','/pricing/sidequest/','/pricing/explore/','/pricing/explore/snezhnaya/','/pricing/explore/snezhnaya/map/'].includes(route))await page.screenshot({path:new URL(`${device}-${route.replaceAll('/','-')||'home'}.png`,evidence).pathname,fullPage:true});
   }
   await page.goto(server.url+'/pricing/sidequest/');assert.equal(await page.locator('.task-table tbody tr').count(),83);if(device==='mobile'){const table=page.locator('.task-section .table-scroll').first();await table.focus();await page.keyboard.press('ArrowRight');await page.waitForTimeout(100);assert.ok(await table.evaluate(el=>el.scrollLeft>0),'Mobile table must support keyboard horizontal scrolling');assert.ok(await page.locator('.table-scroll-hint').first().isVisible(),'Mobile table scroll cue');}
   await page.goto(server.url+'/pricing/explore/snezhnaya/');assert.ok((await page.locator('body').innerText()).includes('553.5'));
@@ -55,5 +55,5 @@ try {
  const image=await sharp(new URL('../public/downloads/full-price-list.png',import.meta.url).pathname).metadata();assert.equal(image.width,1600);assert.ok(image.height>5000);
  assert.deepEqual(errors,[],'Browser page errors or failed resources');
  await writeFile(new URL('browser-results.json',evidence),JSON.stringify({checkedAt:new Date().toISOString(),routes:40,browserVisits:results.length,viewports:['1440×1000','390×844'],internalTargets:links.size,clipboard:['wechat','qq','denied fallback'],download:true,keyboardSkip:true,longImage:{width:image.width,height:image.height},errors,results},null,2));
- console.log(`PASS: 40 routes × 2 viewports (${results.length} browser visits), ${links.size} internal targets, 83 task rows, clipboard success/failure, long-image download, keyboard skip, 404; no page errors.`);
+ console.log(`PASS: 41 routes × 2 viewports (${results.length} browser visits), ${links.size} internal targets, 83 task rows, clipboard success/failure, long-image download, keyboard skip, 404; no page errors.`);
 } finally{await instance.close();await server.close()}
